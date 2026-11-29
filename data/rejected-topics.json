@@ -1,17 +1,5 @@
 [
   {
-    "parmakIzi": "29 ekim cumhuriyet bayramı",
-    "baslik": "29 Ekim Cumhuriyet Bayramı",
-    "sebep": "\"Cumhuriyet Bayramı\" daha önce işlendi",
-    "tarih": "2026-10-29T05:01:50.210Z"
-  },
-  {
-    "parmakIzi": "mustafa sarıgül",
-    "baslik": "Mustafa Sarıgül",
-    "sebep": "uygun değil: Yaşayan gerçek bir siyasetçi ve kişi olması nedeniyle site yayın ilkelerine uygun değildir.",
-    "tarih": "2026-10-30T05:01:35.765Z"
-  },
-  {
     "parmakIzi": "sinem dedetaş",
     "baslik": "Sinem Dedetaş",
     "sebep": "uygun değil: Yaşayan gerçek bir kişi olduğu için konu odağı olarak site politikalarına uymuyor.",
@@ -220,5 +208,41 @@
     "baslik": "Deniz Bayramoğlu",
     "sebep": "uygun değil: Konu odağı yaşayan bir gerçek kişidir.",
     "tarih": "2026-11-28T05:01:38.497Z"
+  },
+  {
+    "parmakIzi": "cengiz topel",
+    "baslik": "Cengiz Topel",
+    "sebep": "Kara liste ihlali: işkence",
+    "tarih": "2026-11-29T05:05:13.213Z"
+  },
+  {
+    "parmakIzi": "tahir elçi",
+    "baslik": "Tahir Elçi",
+    "sebep": "uygun değil: Yaşayan ya da yakın geçmişte hayatını kaybetmiş siyasi/adli bir figür olması ve sitenin içerik politikalarına (suç, şiddet, adli olaylar, yakın tarihli trajediler) uygun olmaması.",
+    "tarih": "2026-11-29T05:05:14.061Z"
+  },
+  {
+    "parmakIzi": "yunus akgün",
+    "baslik": "Yunus Akgün",
+    "sebep": "uygun değil: Konu odağı yaşayan bir gerçek kişidir ve canlılar/yaşayan insanlar doğrudan içerik kuralımız gereği uygun değildir.",
+    "tarih": "2026-11-29T05:05:14.856Z"
+  },
+  {
+    "parmakIzi": "mustafa keser",
+    "baslik": "Mustafa Keser",
+    "sebep": "uygun değil: Yaşayan bir gerçek kişi (sanatçı/müzisyen) hakkında içerik üretilemez.",
+    "tarih": "2026-11-29T05:05:15.539Z"
+  },
+  {
+    "parmakIzi": "mahinur özdemir göktaş",
+    "baslik": "Mahinur Özdemir Göktaş",
+    "sebep": "uygun değil: Yaşayan bir siyasetçi ve devlet görevlisi olması nedeniyle site politika kurallarına (siyaset ve yaşayan gerçek kişi) uymamaktadır.",
+    "tarih": "2026-11-29T05:05:16.359Z"
+  },
+  {
+    "parmakIzi": "linet",
+    "baslik": "Linet",
+    "sebep": "uygun değil: Yaşayan bir gerçek kişi (sanatçı)",
+    "tarih": "2026-11-29T05:05:17.110Z"
   }
 ]

@@ -1,14 +1,16 @@
 {
-  "tarih": "2026-11-28T05:05:01.545Z",
+  "tarih": "2026-11-29T05:06:40.162Z",
   "basarili": true,
   "uretilenIcerikSayisi": 1,
   "otomatikYayinlanan": 0,
   "onayaDusen": 1,
-  "reddedilen": 4,
+  "reddedilen": 6,
   "hatalar": [
-    "Sera Kadıgil: uygun değil: Yaşayan bir gerçek kişi (siyasetçi) olduğu için site kurallarına göre uygun değildir.",
-    "Kassoum Ouattara: uygun değil: Yaşayan bir gerçek sporcu (futbolcu) olduğu için site politikalarına uygun değil.",
-    "2028 UEFA ülkeler sıralaması: \"UEFA ülkeler sıralaması\" daha önce işlendi",
-    "Deniz Bayramoğlu: uygun değil: Konu odağı yaşayan bir gerçek kişidir."
+    "Cengiz Topel: Kara liste ihlali: işkence",
+    "Tahir Elçi: uygun değil: Yaşayan ya da yakın geçmişte hayatını kaybetmiş siyasi/adli bir figür olması ve sitenin içerik politikalarına (suç, şiddet, adli olaylar, yakın tarihli trajediler) uygun olmaması.",
+    "Yunus Akgün: uygun değil: Konu odağı yaşayan bir gerçek kişidir ve canlılar/yaşayan insanlar doğrudan içerik kuralımız gereği uygun değildir.",
+    "Mustafa Keser: uygun değil: Yaşayan bir gerçek kişi (sanatçı/müzisyen) hakkında içerik üretilemez.",
+    "Mahinur Özdemir Göktaş: uygun değil: Yaşayan bir siyasetçi ve devlet görevlisi olması nedeniyle site politika kurallarına (siyaset ve yaşayan gerçek kişi) uymamaktadır.",
+    "Linet: uygun değil: Yaşayan bir gerçek kişi (sanatçı)"
   ]
 }
