@@ -1,49 +1,49 @@
 {
-  "tarih": "2026-11-28",
+  "tarih": "2026-11-29",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1660,
-      "baslik": "Royal Society Kuruldu",
-      "metin": "Robert Boyle, Christopher Wren ve aralarında önde gelen bilim insanlarının da bulunduğu bir grup, Londra'daki Gresham College'da bir araya gelerek bugün Royal Society olarak bilinen köklü bilim topluluğunu kurdu. Bu buluşma, modern bilimsel metodolojinin kurumsallaşmasında dönüm noktası oldu.",
+      "yil": 1877,
+      "baslik": "Thomas Edison Fonograf Cihazının Tanıtımını Yaptı",
+      "metin": "Thomas Edison, ses kaydı ve kitle iletişimi alanında çığır açan fonograf cihazının ilk tanıtımını gerçekleştirdi. Bu icat, 20. yüzyıl yaşamını ve ses teknolojisinin gelişimini derinden etkileyen en önemli adımlardan biri oldu.",
+      "kategori": "icat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Thomas_Edison"
+    },
+    {
+      "yil": 1899,
+      "baslik": "FC Barcelona Kulübü Kuruldu",
+      "metin": "İspanya'nın Katalonya bölgesindeki Barselona şehrinde FC Barcelona futbol kulübü kuruldu. Kulüp, günümüzde İspanyol futbolunun en üst ligi olan La Liga'nın en köklü ve başarılı temsilcilerinden biri haline geldi.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/FC_Barcelona"
+    },
+    {
+      "yil": 1922,
+      "baslik": "Firavun Tutankhamun'un Mezarı Ziyarete Açıldı",
+      "metin": "Arkeolog Howard Carter, Mısır'ın Luksor kentindeki Krallar Vadisi'nde keşfettiği ünlü Firavun Tutankhamun'un mezarını halkın ziyaretine açtı. Bu büyük keşif dünya arkeoloji tarihinde büyük bir heyecan yarattı.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Howard_Carter"
+    },
+    {
+      "yil": 1929,
+      "baslik": "Richard E. Byrd Güney Kutbu Üzerinde Uçtu",
+      "metin": "Amerikalı Amiral Richard E. Byrd, gerçekleştirdiği öncü keşif seferiyle Güney Kutbu üzerinde uçan ilk insan unvanını kazandı. Bu uçuş, kutup bölgelerinin keşfi ve havacılık tarihinde dönüm noktası olarak kayıtlara geçti.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri"
+    },
+    {
+      "yil": 1944,
+      "baslik": "Mavi Bebek Sendromu İçin İlk Cerrahi Tedavi",
+      "metin": "Yenidoğan kalp hastalığı olan Mavi Bebek Sendromu'nu düzeltmek amacıyla insan üzerinde ilk cerrahi tedavi cerrahlar Alfred Blalock ve Vivien Thomas tarafından gerçekleştirildi. Bu tarihi operasyon Baltimore'daki Johns Hopkins Hastanesi'nde yapıldı.",
       "kategori": "bilim",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Robert_Boyle"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Mavi_bebek_ameliyat%C4%B1"
     },
     {
-      "yil": 1814,
-      "baslik": "The Times Buharlı Matbaayla Basıldı",
-      "metin": "Londra merkezli The Times gazetesi, Koenig & Bauer ekibi tarafından inşa edilen buhar gücüyle çalışan matbaa presinde üretilen ilk gazete oldu. Bu yenilik, gazetecilik ve basım tarihinde devrim yarattı.",
-      "kategori": "icat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/The_Times"
-    },
-    {
-      "yil": 1862,
-      "baslik": "Notts County F.C. Kuruldu",
-      "metin": "İngiltere'nin Nottingham kentinde kurulan Notts County Football Club, profesyonel futbolun bugüne ulaşan en eski kulübü unvanını kazandı. Kulüp, 1862'den beri aralıksız olarak futbol faaliyetlerini sürdürmektedir.",
-      "kategori": "spor",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Notts_County_F.C."
-    },
-    {
-      "yil": 1893,
-      "baslik": "Yeni Zelanda'da Kadınlar İlk Kez Oy Kullandı",
-      "metin": "Yeni Zelanda genel seçimlerinde kadınlar tarihte ilk kez bir ulusal seçimde sandık başına gitti. Bu gelişme, kadınların siyasi haklar mücadelesinde dünya çapında emsal teşkil eden tarihi bir adım oldu.",
-      "kategori": "tarih",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Yeni_Zelanda"
-    },
-    {
-      "yil": 1958,
-      "baslik": "SM-65 Atlas Roketinin İlk Uçuşu",
-      "metin": "Amerika Birleşik Devletleri tarafından geliştirilen ilk kıtalararası balistik füze olan SM-65 Atlas, ilk başarılı uçuşunu gerçekleştirdi. Bu tarihi uçuş, uzay ve savunma teknolojisinde yeni bir dönemin kapılarını araladı.",
-      "kategori": "icat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/SM-65_Atlas"
-    },
-    {
-      "yil": 1967,
-      "baslik": "İlk Pulsar Keşfedildi",
-      "metin": "Astrofizikçi Jocelyn Bell Burnell, radyo teleskop verilerini incelerken tuhaf sinyaller fark etti ve bu sayede evrendeki ilk pulsar keşfedilmiş oldu. Bu dönüm noktası niteliğindeki keşif, astrofizik dünyasında çığır açtı.",
+      "yil": 1961,
+      "baslik": "Enos Adlı Şempanze Dünya Yörüngesinde",
+      "metin": "Mercury-Atlas 5 görevi kapsamında uzaya gönderilen Enos adlı şempanze, Dünya'nın etrafını iki kez turlayarak bu başarıyı elde eden ilk şempanze oldu. Uzay araştırmaları tarihinde çığır açan bu uçuşun ardından kapsül Puerto Rico açıklarına indi.",
       "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Mercury-Atlas_5"
     }
   ]
 }
