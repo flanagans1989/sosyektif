@@ -1,16 +1,9 @@
 {
-  "tarih": "2026-11-29T05:06:40.162Z",
+  "tarih": "2026-11-30T05:03:10.817Z",
   "basarili": true,
   "uretilenIcerikSayisi": 1,
-  "otomatikYayinlanan": 0,
-  "onayaDusen": 1,
-  "reddedilen": 6,
-  "hatalar": [
-    "Cengiz Topel: Kara liste ihlali: işkence",
-    "Tahir Elçi: uygun değil: Yaşayan ya da yakın geçmişte hayatını kaybetmiş siyasi/adli bir figür olması ve sitenin içerik politikalarına (suç, şiddet, adli olaylar, yakın tarihli trajediler) uygun olmaması.",
-    "Yunus Akgün: uygun değil: Konu odağı yaşayan bir gerçek kişidir ve canlılar/yaşayan insanlar doğrudan içerik kuralımız gereği uygun değildir.",
-    "Mustafa Keser: uygun değil: Yaşayan bir gerçek kişi (sanatçı/müzisyen) hakkında içerik üretilemez.",
-    "Mahinur Özdemir Göktaş: uygun değil: Yaşayan bir siyasetçi ve devlet görevlisi olması nedeniyle site politika kurallarına (siyaset ve yaşayan gerçek kişi) uymamaktadır.",
-    "Linet: uygun değil: Yaşayan bir gerçek kişi (sanatçı)"
-  ]
+  "otomatikYayinlanan": 1,
+  "onayaDusen": 0,
+  "reddedilen": 0,
+  "hatalar": []
 }
