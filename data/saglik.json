@@ -1,5 +1,5 @@
 {
-  "sonDenetim": "2026-11-30T12:17:27.452Z",
+  "sonDenetim": "2026-11-30T18:01:21.480Z",
   "toplamKontrol": 49,
   "sorunlar": {
     "onay-bekleyen": {
@@ -12,7 +12,7 @@
     "workflow-weekly-analytics.yml": {
       "alan": "Zamanlayıcı",
       "durum": "hata",
-      "detay": "Haftalık Analitik son çalışması başarısız (failure): https://github.com/flanagans1989/sosyektif/actions/runs/46358542810",
+      "detay": "Haftalık Analitik son çalışması başarısız (failure): https://github.com/flanagans1989/sosyektif/actions/runs/46462857176",
       "cozum": "Logu incele.",
       "ilkGorulme": "2026-11-30T06:01:23.648Z"
     },
