@@ -1,66 +1,66 @@
 {
-  "hafta": "2026-11-23",
+  "hafta": "2026-11-30",
   "uretenProvider": "gemini",
   "burclar": {
     "koc": {
-      "genel": "Sevgili Koç, bu hafta adeta durdurulamaz bir enerjiyle güne başlayabilirsin. İçindeki o 'hemen şimdi' diyen ses yine kulaklarını çınlatacak ama bu kez biraz strateji yapmakta fayda var. Aceleci kararlar yerine nefes alıp plan yaparsan, haftanın sonunda kazanan sen olursun.",
-      "ask": "Kalbin boşsa ani bir elektriklenme yaşanabilir, hazırlıklı ol. İlişkisi olanlar ise partnerleriyle birlikte yeni bir maceraya atılmak için harika bir dönemde.",
-      "kariyer": "Projelerini hızlandırmak için harika bir ivme yakalıyorsun; ancak ekip arkadaşlarına biraz alan tanımayı unutma."
+      "genel": "Sevgili Koç, haftaya pilleri yüzde yüz dolu şekilde başlıyorsun ama ortalığı ateşe vermeden önce derin bir nefes al. Enerjini doğru yere kanalize edersen, dağları delebilirsin; yoksa sadece kendi etrafında dönersin. Hafta ortasında aceleci kararlar almaktan kaçın, biraz sakinlik kimseye zarar vermez.",
+      "ask": "Kalbin hızlı atıyor ama karşı tarafın hızına yetişebilmesi için ona biraz zaman tanımalısın. İlişkilerde sabırlı olmak bazen en büyük maceradır.",
+      "kariyer": "Projelerinde hız kesmek istemiyorsun ancak detayları gözden kaçırmamakta fayda var. Ekip çalışmalarında liderliği ele alırken tonunu yumuşak tut."
     },
     "boga": {
-      "genel": "Yıldızlar bu hafta konfor alanından birazcık olsun çıkman için göz kırpıyor sevgili Boğa. Hep aynı kahveciye gitmek, hep aynı yolu yürümek tatlı ama bazen değişiklik iyidir. Ufak sürprizlere kapını arala, hayatın tadı böyle çıkıyor.",
-      "ask": "Aşkta güven ve huzur arayışın bu hafta tavan yapıyor. Birlikte evde geçirilecek sakin ama keyifli bir akşam her şeye bedel.",
-      "kariyer": "İş yerinde detaylara takılıp büyük resmini kaçırma. Sabırlı duruşun sayesinde karmaşık işlerin altından kolayca kalkacaksın."
+      "genel": "Yahu Boğa, bu hafta konfor alanından çıkmak senin için biraz zorlayıcı olabilir ama değişim kapıda. Kahveni alıp pencereden dışarı bakmak yerine, uzun zamandır ertelediğin ufak adımları atmak için harika bir zaman. Kendini şımartmayı unutma tabii, o ayrı.",
+      "ask": "Aşk hayatında güven ve huzur arayışın tavan yapıyor. Partnerinle evde yapacağınız sakin bir film gecesi tüm haftanın yorgunluğunu alır.",
+      "kariyer": "İş yerinde istikrarını koruyorsun fakat yeni fikirlere kapı aralamak sana sürpriz başarılar getirebilir. Rutinini biraz esnet."
     },
     "ikizler": {
-      "genel": "Zihnin yine lunapark gibi cıvıl cıvıl sevgili İkizler! Bu hafta telefonun hiç susmayabilir, sosyal takvimin de epey kabarık. Bilgi akışına yetişeyim derken enerjini tüketme, arada bir fişi çekip kafanı dinlemek senin de hakkın.",
-      "ask": "Flörtöz enerjinin en yüksek olduğu haftalardantesadüfen karşılaştığın biri aklını başından alabilir. İlişkilerde ise açık iletişim her kapıyı açar.",
-      "kariyer": "Girdiği her ortamda fikirlerinle dikkat çekiyorsun. Çoklu görev yeteneğin sayesinde yarım kalan işleri hızla bitireceksin."
+      "genel": "Zihnin yine karnaval yeri gibi, maşallah bir saniye durmuyor sevgili İkizler! Bu hafta aynı anda kırk farklı şeyle ilgilenmek isteyebilirsin ama odaklanmakta zorlanabilirsin. Bilgi alışverişi ve sosyal ortamlar enerjini yükseltecek.",
+      "ask": "Flörtöz hallerin başını döndürebilir ama kelimelerini seçerken biraz dikkatli ol. Aşkta kafa dengi biriyle yapacağın uzun sohbetler ruhuna iyi gelecek.",
+      "kariyer": "Toplantılarda ve sunumlarda pratik zekânla dikkat çekiyorsun. Dağınık notlarını bir araya getirmek işlerini epey hızlandıracaktır."
     },
     "yengec": {
-      "genel": "Bu hafta iç dünyana dönmek, biraz ev hibernasyonu yapmak isteyebilirsin sevgili Yengeç. Kendi kabuğuna çekilip pufidik battaniyenin altında dinlenmek en doğal hakkın. Duygusal dalgalanmaları orantılı yaşa, her şeyi fazla kafaya takmamaya çalış.",
-      "ask": "Romantizm rüzgarları esiyor; eski defterler açılmasa da geleceğe dair tatlı hayaller kurulabilir. Partnerine içini dökmenin tam zamanı.",
-      "kariyer": "Ofis ortamındaki ufak gerginlikleri kişisel algılama. Kendi işine odaklanarak huzurunu koruyabilirsin."
+      "genel": "İç sesinin sesini biraz fazla açmış olabilir misin bu aralar sevgili Yengeç? Duygusal dalgalanmalar yaşasan da, hafta ilerledikçe evinde ve sevdiklerinin yanında huzuru bulacaksın. Kendi kabuğuna çekilmek dinlenmene yardımcı olur.",
+      "ask": "Romantizm rüzgarları esiyor; geçmişi kurcalamak yerine bugünün tadını çıkar. Partnerine hissettiklerini açıkça söylemek aradaki bağı güçlendirir.",
+      "kariyer": "Çalışma ortamında uyumu sağlamak için köprüleri kuran kişi sen oluyorsun. Sezgilerine güvenerek aldığın kararlar seni yanıltmaz."
     },
     "aslan": {
-      "genel": "Sahne senin sevgili Aslan, spot lambaları bu hafta doğrudan seni gösteriyor! Girdiğin ortamlarda dikkat çekmemen imkansız gibi bir şey. Bu parlak enerjiyi yaratıcı projelere yönlendirirsen, adından sıklıkla söz ettirebilirsin.",
-      "ask": "İlgi odağı olmaktan hoşlandığın bu dönemde kalbini çalacak kişi sana övgülerle yaklaşabilir. İlişkilerde romantik jestler havada uçuşuyor.",
-      "kariyer": "Liderlik özelliklerin ön plana çıkıyor, yönlendirici rol üstlenmekten çekinme. Toplantılarda fikirlerinle herkesi etkileyeceksin."
+      "genel": "Işıklar üzerindeyken parlamamak senin harcın değil zaten sevgili Aslan! Bu hafta sosyal hayatın ve yaratıcı projelerin hız kazanıyor. Sahneyi başkalarıyla paylaşmak ve onlardan ilham almak sana çok şey katacak.",
+      "ask": "İlgi odağı olmak hoşuna gidiyor ama karşı tarafın da duygularını ifade etmesine izin ver. Küçük jestler ilişkinize taze bir soluk getirebilir.",
+      "kariyer": "Kariyerinde yaratıcı yönünü konuşturabileceğin fırsatlar kapıda. Özgüvenin tam, ancak egonu biraz geride tutmak işleri daha da kolaylaştırır."
     },
     "basak": {
-      "genel": "Plan, program, liste... Evet sevgili Başak, senin favori üçlün yine sahneye çıkıyor. Haftanın başı biraz koşturmacalı geçse de düzen kurma becerin sayesinde her şey yoluna girecek. Kendine karşı biraz daha yumuşak ol, her şeyi mükemmel yapmak zorunda değilsin.",
-      "ask": "Aşkta mantık ile duygu arasında gidip gelebilirsin. İlişkisi olanlar için ortak sorumlulukları paylaşmak bağı güçlendiriyor.",
-      "kariyer": "Titiz çalışmaların yöneticilerinin gözünden kaçmıyor. Düzenlediğin dosyalar ve aldığın notlar seni olası krizlerden koruyacak."
+      "genel": "Listeler hazır mı sevgili Başak? Bu hafta her şeyi kusursuz yapma isteğin dorukta, ama ellerini biraz serbest bırak. Hayat her zaman senin Excel tablon gibi ilerlemez, bazen akışına bırakmak da bir sanattır.",
+      "ask": "Aşkı bile analiz etmeye çalışmaktan vazgeçip anı yaşamaya ne dersin? Kusursuz bir partner aramak yerine, paylaşılan anların tadını çıkar.",
+      "kariyer": "Detaylardaki ustalığın sayesinde krizleri zahmetsizce atlatıyorsun. İş arkadaşlarına karşı biraz daha esnek ve anlayışlı yaklaşman iyi olabilir."
     },
     "terazi": {
-      "genel": "Estetik, denge ve güzellik bu hafta seninle olsun sevgili Terazi. Karar vermekte zorlandığın konular varsa, iç sesin sana doğru yolu fısıldayacak. Sosyal ilişkilerinde arabulucu rolü üstlenebilir, çevrene neşe saçabilirsin.",
-      "ask": "Göz alıcı enerjin sayesinde caziben dorukta. İlişkilerde uyumu yakalamak için karşı tarafın da ne hissettiğine kulak vermelisin.",
-      "kariyer": "Ortaklı işlerde ve müzakerelerde diplomatik zekanla konuşturuyorsun. Uzlaşmacı tavrın kilitleri açacak."
+      "genel": "Dengeyi bulma çaban bu hafta yine başrolde sevgili Terazi, ama herkesi memnun edemezsin bunu artık kabullen. Estetik işlerle uğraşmak, sanatla ilgilenmek veya sadece güzel bir kahve içmek ruhuna çok iyi gelecektir.",
+      "ask": "Kararsızlıklar bazen romantik anları gölgeleyebilir, içinden geldiği gibi hareket et. İlişkilerde net olmak her zaman en iyisidir.",
+      "kariyer": "Ortaklı işlerde ve müzakerelerde diplomatik yönünle öne çıkıyorsun. Karar vermekte zorlandığında güvendiğin birinin fikrini alabilirsin."
     },
     "akrep": {
-      "genel": "Derin suların insanı sevgili Akrep, bu hafta sezgilerin ekstra güçlü çalışıyor. Arkanda dönen dolapları ya da söylenenleri hemen hissedebilirsin. Bu yoğun enerjiyi seni aşağı çeken şeylerden arınmak ve yenilenmek için kullan.",
-      "ask": "Tutku ve gizem bir arada! İlişkilerde derin sohbetler ve sarsıcı yüzleşmeler gündeme gelebilir, kalbinin sesini dinle.",
-      "kariyer": "Stratejik hamleler yapmak için uygun bir hafta. Kimseye hemen güvenmeden, kendi arka plan çalışmanı gizlice yürütmek isteyebilirsin."
+      "genel": "Gizemli akrep, bu hafta içindeki dönüştürücü gücü derinden hissedeceksin. Derinlemesine araştırmak istediğin konular veya yüzleşmekten korktuğun meseleler gündeme gelebilir. Sezgilerin bu hafta senin en sadık rehberin olacak.",
+      "ask": "Tutku ve derin bağlar ön planda; yüzeysel ilişkiler seni hiç sarmıyor zaten. Kalbini açtığın kişiyle aranızdaki bağ bambaşka bir boyuta taşınebilir.",
+      "kariyer": "Stratejik planlama gerektiren işlerde aranan isim sensin. Kimseye söylemediğin o harika fikrini hayata geçirmek için doğru zaman yaklaşıyor."
     },
     "yay": {
-      "genel": "Gezgin ruhun uyandı mı sevgili Yay? Yeni yerler görmek, yeni felsefeler keşfetmek ya da sadece rutin dışına çıkmak için harika bir hafta. İyimserliğin çevrendekilere de bulaşacak, hayatın keyifli yönlerine odaklanmak sana çok iyi gelecek.",
-      "ask": "Hayata benzer pencerelerden baktığın Biriyle tanışma ihtimalin yüksek. İlişkilerde macera dolu planlar yapabilirsiniz.",
-      "kariyer": "Eğitim, seyahat veya uzaklarla ilgili işlerinde hareketlilik var. Vizyoner bakış açınla yeni fırsatların kapısını aralayabilirsin."
+      "genel": "Heyecan arayan maceracı ruhun bu hafta yine yerinde duramıyor sevgili Yay! Yeni yerler görmek, yeni felsefeler keşfetmek veya sadece seyahat planı yapmak seni canlandıracak. Hayata neşeyle bakışın etrafındakilere de ilham veriyor.",
+      "ask": "Aşkta özgürlük alanına düşkünsün ama kalbini heyecanlandıran o sürpriz kişi tüm dengeni değiştirebilir. Eğlenceli planlar yapmak için harika bir hafta.",
+      "kariyer": "Ufuk açıcı projeler ve eğitim konuları gündeminde yer alabilir. Büyük resmi görürken ufak detayları atlamamaya özen göster yeter."
     },
     "oglak": {
-      "genel": "Disiplin timsali sevgili Oğlak, sorumlulukların yine bir hayli fazla ama altından kalkamayacağın hiçbir şey yok. Bu hafta uzun vadeli planlarını gözden geçirmek ve toparlanmak için ideal. Arada sırada mola vermeyi ve kahveni yudumlamayı unutma.",
-      "ask": "Aşkı biraz daha ciddi ve ayakları yere basan şekilde ele alıyorsun. Partnerinle geleceğe yönelik somut adımlar konuşulabilir.",
-      "kariyer": "Kariyer basamaklarını tırmanırken attığın adımlar son derece sağlam. Yoğun tempoda organize kalmak senin süper gücün."
+      "genel": "Çalışkan Oğlak, bu hafta sorumlulukların biraz ağır gelebilir ama senin sırtından yük kalkmaz da kiminkinden kalkar? Yine de kendine zaman ayırmayı, mola vermeyi unutma. Hayat sadece işten ibaret değil, biraz gülümse.",
+      "ask": "İlişkilerde mantıklı yaklaşımını bir kenara bırakıp biraz duygularına alan açmalısın. Partnerine karşı sevgini göstermekten çekinme.",
+      "kariyer": "Disiplinli çalışmanın meyvelerini toplamak üzeresin. Uzun vadeli hedeflerine odaklanmak için harika bir dönemdesin, sabrının karşılığını alıyorsun."
     },
     "kova": {
-      "genel": "Geleceğin fikirlerini bugünden üreten sevgili Kova, zihnin yine harika projelerle dolu. Toplumsal konular, arkadaş grupları ve teknolojik yenilikler gündemini meşgul edebilir. Farklı olmaktan korkma, senin tarzın bu hafta ilham verici.",
-      "ask": "Arkadaş ortamında başlayan bir yakınlaşma romantik bir boyuta evrilebilir. İlişkilerde özgürlük alanına saygı duyulması en önemli kural.",
-      "kariyer": "Yenilikçi fikirlerinle çalışma arkadaşlarına ilham oluyorsun. Alışılmışın dışındaki yöntemlerin bu hafta epey işine yarayacak."
+      "genel": "Geleceğin planlarını şimdiden yapan vizyoner Kova, bu hafta sosyal çevrende çığır açacak fikirler üretebilirsin. Farklı insanlarla tanışmak, topluluk projelerinde yer almak sana gurur ve neşe verecek.",
+      "ask": "Arkadaşlığın romantiğe dönüştüğü anlar yaşanabilir. Zihinsel olarak seni beslemeyen ilişkiler ise bu hafta hiç çekilmez.",
+      "kariyer": "İnovatif ve teknolojik yaklaşımlar iş hayatında işini epey kolaylaştıracak. Alışılmışın dışındaki çözümlerinle yöneticilerinin dikkatini çekebilirsin."
     },
     "balik": {
-      "genel": "Hassas ve hayalperest balığımız, bu hafta rüzgar seni nereye götürürse orada olacaksın gibi. Sanatsal faaliyetler, müzik ve meditasyon ruhuna şifa gibi gelecektir. Dış dünyanın gürültüsünden biraz uzaklaşıp kendi iç huzurunu bulmaya çalış.",
-      "ask": "Romantik ve masalsı bir hafta seni bekliyor. Karşındaki kişiye karşı inanılmaz bir şefkat besleyebilir, duygusal bağları derinleştirebilirsin.",
-      "kariyer": "Yaratıcılığın zirvesindesin; ilham gerektiren işlerde harikalar yaratabilirsin. Dağınıklığa karşı biraz dikkatli olmakta fayda var."
+      "genel": "Hayal aleminden dünyaya kısa bir dönüş yapma vakti sevgili Balık, ama yine de rüya gibi bir hafta seni bekliyor. Sanatsal yeteneklerini ortaya koymak, müzik dinlemek veya doğayla baş başa kalmak enerjini yenileyecek.",
+      "ask": "Koşulsuz sevgi ve romantizm rüzgarı esiyor. Kalbin boşsa, beklenmedik bir anda karşına çıkabilecek ruh eşi hissi seni şaşırtabilir.",
+      "kariyer": "İş yerinde yaratıcılığın konuşturacağın bir döneme giriyorsun. Sezgilerin sayesinde sezgisel olarak doğru adımları atabilirsin, iç sesini dinle."
     }
   }
 }

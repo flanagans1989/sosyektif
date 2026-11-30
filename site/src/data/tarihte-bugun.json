@@ -1,49 +1,42 @@
 {
-  "tarih": "2026-11-29",
+  "tarih": "2026-11-30",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1877,
-      "baslik": "Thomas Edison Fonograf Cihazının Tanıtımını Yaptı",
-      "metin": "Thomas Edison, ses kaydı ve kitle iletişimi alanında çığır açan fonograf cihazının ilk tanıtımını gerçekleştirdi. Bu icat, 20. yüzyıl yaşamını ve ses teknolojisinin gelişimini derinden etkileyen en önemli adımlardan biri oldu.",
+      "yil": 1934,
+      "baslik": "Flying Scotsman 100 Mil Sınırını Aştı",
+      "metin": "Flying Scotsman adlı buharlı lokomotif, resmi olarak saatte 100 millik hızı aşan ilk buharlı lokomotif oldu. Sir Nigel Gresley tarafından tasarlanan bu mühendislik harikası tren demir yolu tarihinde çığır açtı.",
       "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Thomas_Edison"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/LNER_Class_A3_4472_Flying_Scotsman"
     },
     {
-      "yil": 1899,
-      "baslik": "FC Barcelona Kulübü Kuruldu",
-      "metin": "İspanya'nın Katalonya bölgesindeki Barselona şehrinde FC Barcelona futbol kulübü kuruldu. Kulüp, günümüzde İspanyol futbolunun en üst ligi olan La Liga'nın en köklü ve başarılı temsilcilerinden biri haline geldi.",
-      "kategori": "sanat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/FC_Barcelona"
-    },
-    {
-      "yil": 1922,
-      "baslik": "Firavun Tutankhamun'un Mezarı Ziyarete Açıldı",
-      "metin": "Arkeolog Howard Carter, Mısır'ın Luksor kentindeki Krallar Vadisi'nde keşfettiği ünlü Firavun Tutankhamun'un mezarını halkın ziyaretine açtı. Bu büyük keşif dünya arkeoloji tarihinde büyük bir heyecan yarattı.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Howard_Carter"
-    },
-    {
-      "yil": 1929,
-      "baslik": "Richard E. Byrd Güney Kutbu Üzerinde Uçtu",
-      "metin": "Amerikalı Amiral Richard E. Byrd, gerçekleştirdiği öncü keşif seferiyle Güney Kutbu üzerinde uçan ilk insan unvanını kazandı. Bu uçuş, kutup bölgelerinin keşfi ve havacılık tarihinde dönüm noktası olarak kayıtlara geçti.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Amerika_Birle%C5%9Fik_Devletleri"
-    },
-    {
-      "yil": 1944,
-      "baslik": "Mavi Bebek Sendromu İçin İlk Cerrahi Tedavi",
-      "metin": "Yenidoğan kalp hastalığı olan Mavi Bebek Sendromu'nu düzeltmek amacıyla insan üzerinde ilk cerrahi tedavi cerrahlar Alfred Blalock ve Vivien Thomas tarafından gerçekleştirildi. Bu tarihi operasyon Baltimore'daki Johns Hopkins Hastanesi'nde yapıldı.",
+      "yil": 1936,
+      "baslik": "Alan Turing Turing Makinesi'nin Detaylarını Yayınladı",
+      "metin": "İngiliz matematikçi Alan Turing, her türlü bilgisayar algoritmasının mantığını simüle edebilen soyut bir cihaz olan Turing makinesinin ilk detaylarını yayınladı. Bu çalışma, teorik bilgisayar biliminin temellerini attı.",
       "kategori": "bilim",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Mavi_bebek_ameliyat%C4%B1"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Alan_Turing"
     },
     {
-      "yil": 1961,
-      "baslik": "Enos Adlı Şempanze Dünya Yörüngesinde",
-      "metin": "Mercury-Atlas 5 görevi kapsamında uzaya gönderilen Enos adlı şempanze, Dünya'nın etrafını iki kez turlayarak bu başarıyı elde eden ilk şempanze oldu. Uzay araştırmaları tarihinde çığır açan bu uçuşun ardından kapsül Puerto Rico açıklarına indi.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Mercury-Atlas_5"
+      "yil": 1952,
+      "baslik": "Bwana Devil Filmi Gösterime Girdi",
+      "metin": "ABD'nin çift projektör kullanılan ilk 3-boyutlu renkli filmi Bwana Devil seyirciyle buluştu. Arch Oboler'in yazıp yönettiği film, sinema teknolojisinde yeni bir dönemin kapılarını araladı.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Bwana_Devil"
+    },
+    {
+      "yil": 1954,
+      "baslik": "Gök Taşı İsabet Eden İlk İnsan Kayda Geçti",
+      "metin": "Alabama'da bir evin çatısından içeri giren gök taşı, uyumakta olan bir kadına çarptı. Bu olay, bir uzay cisminin bir insani yaraladığı doğrulanan ilk vakıa olarak tarihe geçti.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Sylacauga_(meteorite)"
+    },
+    {
+      "yil": 2022,
+      "baslik": "ChatGPT'nin İlk Sürümü Yayınlandı",
+      "metin": "OpenAI tarafından geliştirilen üretken yapay zekâ sohbet botu ChatGPT'nin ilk sürümü kullanıcılarla buluştu. Bu sohbet botu, denetimli ve takviyeli öğrenme teknikleriyle ince ayar yapılmış büyük bir dil modeline dayanıyor.",
+      "kategori": "bilim",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/ChatGPT"
     }
   ]
 }
