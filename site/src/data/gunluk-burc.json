@@ -1,65 +1,65 @@
 {
-  "tarih": "2026-11-30",
+  "tarih": "2026-12-01",
   "uretenProvider": "gemini",
   "burclar": {
     "koc": {
-      "yorum": "Bugün enerjin tavan yapmış durumda sevgili Koç, ama aceleci kararlar alıp ortalığı birbirine katma sakın! İş yerinde küçük bir kriz bile senin pratik zekânla tatlıya bağlanabilir.",
+      "yorum": "Aralık ayına hızlı bir giriş yapıyorsun sevgili Koç, sanki bitirmen gereken 40 tane iş varmış gibi koşturuyorsun. Neyse ki enerjin yüksek, günün sonunda o kahve hak edilecek.",
       "sansliSayi": 7,
       "sansliRenk": "Kırmızı"
     },
     "boga": {
-      "yorum": "Kanepeden kalkmak biraz zor gelebilir ama dışarı adım attığında günün sürprizlerine bayılacaksın. Maddi konularda ise cüzdanına biraz şefkatle yaklaşmanın tam zamanı.",
-      "sansliSayi": 14,
+      "yorum": "Pazartesi sendromu mu? O ne yeniyor mu diyenlerdensin bugün, çünkü konfor alanın o kadar tatlı ki. İş yerinde yeni bir lezzet keşfetmek tüm gününü güzelleştirebilir.",
+      "sansliSayi": 4,
       "sansliRenk": "Yeşil"
     },
     "ikizler": {
-      "yorum": "Aklında yine kırk tane tilki, dolaşıp duruyorsun maşallah! İletişim trafiğin o kadar yoğun ki, akşam eve vardığında telefonunu sessize almakla çok iyi edeceksin.",
-      "sansliSayi": 23,
+      "yorum": "Aklında bin bir tane soru işaretiyle güne başlıyorsun, yine aynı anda beş farklı işle meşgul olma halindesin. İletişim trafiğin o kadar yoğun ki telefonun şarjı erken bitebilir.",
+      "sansliSayi": 14,
       "sansliRenk": "Sarı"
     },
     "yengec": {
-      "yorum": "Ev yengeci ruhun bugün biraz daha baskın çıkabilir, mis gibi kahveni alıp kendi kabuğuna çekilmek isteyebilirsin. Aşk hayatında ise minik bir tatlı jest tüm gününü güzelleştirir.",
-      "sansliSayi": 4,
+      "yorum": "Evden çıkmak istemediğin, battaniyenin altında kalmanın en mantıklı seçenek olduğunu düşündüğün bir gün. Neyse ki işler bir şekilde yolunu bulur, sen biraz kalbini ferah tut.",
+      "sansliSayi": 2,
       "sansliRenk": "Gümüş"
     },
     "aslan": {
-      "yorum": "Işıkların üzerine çevrildiği bir gün seni bekliyor, sahnede sen varsın ve bunu en iyi sen biliyorsun. Harcamalarda biraz ölçülü olursan, cüzdanın da sana hayran kalacak.",
-      "sansliSayi": 1,
+      "yorum": "Sahneler seni çağırıyor sevgilim Aslan, Aralık ayının parlayan yıldızı sensin! Girdiğin her ortamda dikkat çekiyorsun, aşk hayatında da keyifli bir sürpriz kapıda.",
+      "sansliSayi": 9,
       "sansliRenk": "Altın Sarısı"
     },
     "basak": {
-      "yorum": "Etrafındaki dağınıklığı toplama isteğin tuttuysa durma, kafanı da sadeleştirmiş olursun. İş yerinde detaylara takılıp büyük resmi kaçırmamaya özen göster.",
-      "sansliSayi": 12,
+      "yorum": "Toz pembe hayaller yerine yapılacaklar listesiyle ilgileniyorsun, klasik Başak işte! Detaylarda boğulmak yerine büyük resme bakarsan, akşamüstü rahat bir nefes alabilirsin.",
+      "sansliSayi": 5,
       "sansliRenk": "Lacivert"
     },
     "terazi": {
-      "yorum": "Karar vermenin zulüm olduğu günlerden birindeyiz yine, kıyafet seçerken bile ömrün gidebilir! Neyse ki akşam saatlerinde uyumlu ve keyifli bir buluşma tüm kararsızlığını unutturacak.",
+      "yorum": "Günün kararı: Hangi kahveyi içmeli? Estetik zevkinin zirvesinde olduğun bu gün, çevrendeki insanlara da stil koçluğu yapabilirsin. İlişkilerde ise dengeyi bulmak senin elinde.",
       "sansliSayi": 6,
       "sansliRenk": "Pembe"
     },
     "akrep": {
-      "yorum": "Gizemli havan yine doruklarda, kimse içinden geçenleri tahmin edemiyor ve bu durum galiba hoşuna gidiyor. Kariyerinde stratejik bir hamle yapmak için harika bir gün.",
-      "sansliSayi": 9,
+      "yorum": "Gizemli hallerin yine üzerindeyse demek ki sezgilerin tıkır tıkır çalışıyor. İş hayatında arkadan gelen fısıltılara kulak tıkamak en iyisi, sen kendi bildiğin yoldan şaşma.",
+      "sansliSayi": 8,
       "sansliRenk": "Bordo"
     },
     "yay": {
-      "yorum": "Macera ruhun yine sırtını kaşımaya başladı, en azından hafta sonu kaçamağı için plan yapmaya ne dersin? Yeni insanlarla tanışmak enerji seviyeni yukarı taşıyacak.",
-      "sansliSayi": 33,
+      "yorum": "Yeni seyahat planları yapma vakti geldi de geçiyor bile! Kafan uzaklarda olsa da masadaki işleri bitirmek gerekiyor; neyse ki neşeli tavırlarınla ortamın neşesi sen oluyorsun.",
+      "sansliSayi": 11,
       "sansliRenk": "Mor"
     },
     "oglak": {
-      "yorum": "İş, güç, sorumluluk derken bazen hayatı kaçırıyorsun sevgili Oğlak, bugün biraz durup nefes al. Akşamüstü eski bir dosttan gelecek sürpriz bir mesaj yüzünü güldürebilir.",
-      "sansliSayi": 8,
+      "yorum": "Disiplin elden bırakılmıyor ama biraz mola versen dünya batmaz, söz veriyoruz. Kariyerinde stratejik hamleler yapmak için harika bir gündesin, cüzdanına da dikkat.",
+      "sansliSayi": 10,
       "sansliRenk": "Gri"
     },
     "kova": {
-      "yorum": "Fütüristik fikirlerinle yine çevrendekileri şaşırtmaya hazırsın. Teknolojiyle arandaki bağ artarken, sosyal medyada fazla vakit harcayıp gerçek dünyayı ihmal etme.",
-      "sansliSayi": 11,
+      "yorum": "Fütüristik fikirlerinle yine kafaları karıştırmaya hazırsın. Alışılmışın dışındaki çözümlerin sayesinde iş yerinde herkesin beğenisini toplayabilirsin, teknolojiyle aran pek iyi bugün.",
+      "sansliSayi": 17,
       "sansliRenk": "Turkuaz"
     },
     "balik": {
-      "yorum": "Hayal dünyasından gerçek dünyaya ani inişler yapman gerekebilir, dikkat et burası biraz sert! Sanatsal projelere yönelmek ve iç sesini dinlemek için biçilmiş kaftan bir gün.",
-      "sansliSayi": 18,
+      "yorum": "Hayal dünyasından gerçek dünyaya ani inişler yapman gerekebilir ama zorlama, bırak akışta kal. Romantik rüzgarlar esiyor, akşamüstü dinlendirici müzikler ruhuna çok iyi gelecek.",
+      "sansliSayi": 3,
       "sansliRenk": "Deniz Mavisi"
     }
   }

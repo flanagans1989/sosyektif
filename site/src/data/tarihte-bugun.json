@@ -1,42 +1,47 @@
 {
-  "tarih": "2026-11-30",
+  "tarih": "2026-12-01",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1934,
-      "baslik": "Flying Scotsman 100 Mil Sınırını Aştı",
-      "metin": "Flying Scotsman adlı buharlı lokomotif, resmi olarak saatte 100 millik hızı aşan ilk buharlı lokomotif oldu. Sir Nigel Gresley tarafından tasarlanan bu mühendislik harikası tren demir yolu tarihinde çığır açtı.",
+      "yil": 1913,
+      "baslik": "Ford Motor Company Montaj Hattı",
+      "metin": "Ford Motor Company, otomotiv üretim sürecini kökten değiştiren ilk hareketli montaj hattını bu tarihte başlattı. Henry Ford tarafından kurulan şirket, bu yenilikle birlikte seri üretimde devrim yarattı.",
       "kategori": "icat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/LNER_Class_A3_4472_Flying_Scotsman"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Ford_Motor_Company"
     },
     {
-      "yil": 1936,
-      "baslik": "Alan Turing Turing Makinesi'nin Detaylarını Yayınladı",
-      "metin": "İngiliz matematikçi Alan Turing, her türlü bilgisayar algoritmasının mantığını simüle edebilen soyut bir cihaz olan Turing makinesinin ilk detaylarını yayınladı. Bu çalışma, teorik bilgisayar biliminin temellerini attı.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Alan_Turing"
+      "yil": 1931,
+      "baslik": "İstanbul Sokaklarında Filmi",
+      "metin": "Türk sinema tarihinin ilk sesli filmi olan \"İstanbul Sokaklarında\" izleyiciyle buluştu. Bu yapım, Türk sinemasında ses dönemi adına önemli bir kilometre taşı olarak kayıtlara geçti.",
+      "kategori": "sanat"
     },
     {
       "yil": 1952,
-      "baslik": "Bwana Devil Filmi Gösterime Girdi",
-      "metin": "ABD'nin çift projektör kullanılan ilk 3-boyutlu renkli filmi Bwana Devil seyirciyle buluştu. Arch Oboler'in yazıp yönettiği film, sinema teknolojisinde yeni bir dönemin kapılarını araladı.",
-      "kategori": "sanat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Bwana_Devil"
+      "baslik": "Christine Jorgensen ve Cinsiyet Değiştirme Operasyonu",
+      "metin": "New York Daily News, tıp tarihinin cinsiyet değiştirme ameliyatı geçiren ilk kayda değer vakası olan Christine Jorgensen'in haberlerini yayımladı. Bu olay, dönemin basınında geniş yankı uyandırarak büyük bir merak konusu oldu.",
+      "kategori": "bilim"
     },
     {
-      "yil": 1954,
-      "baslik": "Gök Taşı İsabet Eden İlk İnsan Kayda Geçti",
-      "metin": "Alabama'da bir evin çatısından içeri giren gök taşı, uyumakta olan bir kadına çarptı. Bu olay, bir uzay cisminin bir insani yaraladığı doğrulanan ilk vakıa olarak tarihe geçti.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Sylacauga_(meteorite)"
-    },
-    {
-      "yil": 2022,
-      "baslik": "ChatGPT'nin İlk Sürümü Yayınlandı",
-      "metin": "OpenAI tarafından geliştirilen üretken yapay zekâ sohbet botu ChatGPT'nin ilk sürümü kullanıcılarla buluştu. Bu sohbet botu, denetimli ve takviyeli öğrenme teknikleriyle ince ayar yapılmış büyük bir dil modeline dayanıyor.",
+      "yil": 1959,
+      "baslik": "Antarktika Antlaşması",
+      "metin": "On iki ülke, Soğuk Savaş döneminde imzalanan ilk silah kontrol anlaşması olan Antarktika Antlaşması'nı imzaladı. Bu anlaşma ile kıtadaki tüm askerî faaliyetler yasaklandı ve Antarktika yalnızca bilimsel bir rezerv alanına dönüştürüldü.",
       "kategori": "bilim",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/ChatGPT"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Antarctic_Treaty_System"
+    },
+    {
+      "yil": 1990,
+      "baslik": "Manş Tüneli'nin Birleşmesi",
+      "metin": "İngiltere ile Fransa'yı denizden birbirine bağlayan Manş Tüneli'nin Birleşik Krallık ve Fransa'dan başlayan bölümleri deniz dibinin 40 metre altında buluştu. İki ülkeyi yer altında buluşturan bu devasa demir yolu tüneli ortak yapım olarak hayata geçirildi.",
+      "kategori": "tarih",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Man%C5%9F_T%C3%BCneli"
+    },
+    {
+      "yil": 2020,
+      "baslik": "Arecibo Teleskobu'nun Çöküşü",
+      "metin": "Puerto Rico'daki Arecibo Gözlemevi'nde yer alan devasa radyo teleskop tamamen çöktü. Doğal bir çukura inşa edilen ve kablo montajlı alıcıya sahip olan 305 metrelik bu küresel reflektör tarihe karıştı.",
+      "kategori": "bilim",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Arecibo_Telescope"
     }
   ]
 }
