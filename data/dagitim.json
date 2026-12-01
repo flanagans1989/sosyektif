@@ -2647,5 +2647,17 @@
       }
     },
     "reelIdleri": {}
+  },
+  "antiloplar-hakkinda-duyunca-sasiracaginiz-6-soru": {
+    "eklendi": "2026-12-01T05:02:52.625Z",
+    "kanallar": {
+      "bluesky": {
+        "durum": "ok",
+        "deneme": 1,
+        "sonDeneme": "2026-12-01T05:02:55.424Z",
+        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n3lhs7jsj22v"
+      }
+    },
+    "reelIdleri": {}
   }
 }
