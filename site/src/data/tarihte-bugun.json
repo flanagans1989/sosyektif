@@ -1,47 +1,47 @@
 {
-  "tarih": "2026-12-01",
+  "tarih": "2026-12-02",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1913,
-      "baslik": "Ford Motor Company Montaj Hattı",
-      "metin": "Ford Motor Company, otomotiv üretim sürecini kökten değiştiren ilk hareketli montaj hattını bu tarihte başlattı. Henry Ford tarafından kurulan şirket, bu yenilikle birlikte seri üretimde devrim yarattı.",
+      "yil": 1766,
+      "baslik": "İsveç Basın Özgürlüğü Yasası Onaylandı",
+      "metin": "İsveç meclisi, Basın Özgürlüğü Yasası'nı onaylayarak temel yasa olarak yürürlüğe koydu. Bu adım, konuşma ve basın özgürlüğü tarihinde dünyada atılmış ilk ve en önemli öncü adımlardan biri kabul ediliyor.",
+      "kategori": "tarih"
+    },
+    {
+      "yil": 1901,
+      "baslik": "King Camp Gillette Jiletin Patentini Aldı",
+      "metin": "Girişimci ve mucit King Camp Gillette, modern tıraşta dönüm noktası olan jiletin patentini aldı. Bu pratik buluş, kısa sürede milyonlarca insanın günlük bakım rutininin vazgeçilmezi haline geldi.",
       "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Ford_Motor_Company"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/King_Camp_Gillette"
     },
     {
-      "yil": 1931,
-      "baslik": "İstanbul Sokaklarında Filmi",
-      "metin": "Türk sinema tarihinin ilk sesli filmi olan \"İstanbul Sokaklarında\" izleyiciyle buluştu. Bu yapım, Türk sinemasında ses dönemi adına önemli bir kilometre taşı olarak kayıtlara geçti.",
-      "kategori": "sanat"
+      "yil": 1909,
+      "baslik": "İlk Yapay Plastik Bakalit'in Patenti Alındı",
+      "metin": "Leo Hendrik Baekeland, tamamen sentetik ilk yapay plastik olan bakalit'in patentini aldı. Bu mucizevi malzeme, modern endüstrinin ve günlük hayatın şekillenmesinde çığır açtı.",
+      "kategori": "icat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Leo_Hendrik_Baekeland"
     },
     {
-      "yil": 1952,
-      "baslik": "Christine Jorgensen ve Cinsiyet Değiştirme Operasyonu",
-      "metin": "New York Daily News, tıp tarihinin cinsiyet değiştirme ameliyatı geçiren ilk kayda değer vakası olan Christine Jorgensen'in haberlerini yayımladı. Bu olay, dönemin basınında geniş yankı uyandırarak büyük bir merak konusu oldu.",
+      "yil": 1927,
+      "baslik": "Ford Model A Görücüye Çıktı",
+      "metin": "Ford Motor Company, tam 18 yıl sonra piyasaya sürdüğü ilk yeni otomobili olan Model A'nın ikinci versiyonunu tanıttı. Milyonların sevgisini kazanan efsanevi Model T'nin ardından gelen bu araç, otomotiv dünyasında büyük yankı uyandırdı.",
+      "kategori": "icat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
+    },
+    {
+      "yil": 1942,
+      "baslik": "Chicago'da İlk Kontrollü Nükleer Reaksiyon",
+      "metin": "Şikago'daki bilim insanları, insanlık tarihinin ilk kontrollü zincirleme atomik reaksiyonunu gerçekleştirdi. Bu kritik gelişme, nükleer enerjinin kapılarını aralayan en önemli bilimsel adımlardan biri olarak kayıtlara geçti.",
+      "kategori": "bilim",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Chicago"
+    },
+    {
+      "yil": 1982,
+      "baslik": "İlk Yapay Kalp Barney Clark'a Takıldı",
+      "metin": "Dr. Robert K. Jarvik tarafından geliştirilen ilk yapay kalp, Barney Clark adlı hastaya başarıyla nakledildi. Bu tarihi operasyon, tıp dünyasında yapay organ kullanımında devrim niteliğinde bir dönüm noktası oldu.",
       "kategori": "bilim"
-    },
-    {
-      "yil": 1959,
-      "baslik": "Antarktika Antlaşması",
-      "metin": "On iki ülke, Soğuk Savaş döneminde imzalanan ilk silah kontrol anlaşması olan Antarktika Antlaşması'nı imzaladı. Bu anlaşma ile kıtadaki tüm askerî faaliyetler yasaklandı ve Antarktika yalnızca bilimsel bir rezerv alanına dönüştürüldü.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Antarctic_Treaty_System"
-    },
-    {
-      "yil": 1990,
-      "baslik": "Manş Tüneli'nin Birleşmesi",
-      "metin": "İngiltere ile Fransa'yı denizden birbirine bağlayan Manş Tüneli'nin Birleşik Krallık ve Fransa'dan başlayan bölümleri deniz dibinin 40 metre altında buluştu. İki ülkeyi yer altında buluşturan bu devasa demir yolu tüneli ortak yapım olarak hayata geçirildi.",
-      "kategori": "tarih",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Man%C5%9F_T%C3%BCneli"
-    },
-    {
-      "yil": 2020,
-      "baslik": "Arecibo Teleskobu'nun Çöküşü",
-      "metin": "Puerto Rico'daki Arecibo Gözlemevi'nde yer alan devasa radyo teleskop tamamen çöktü. Doğal bir çukura inşa edilen ve kablo montajlı alıcıya sahip olan 305 metrelik bu küresel reflektör tarihe karıştı.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Arecibo_Telescope"
     }
   ]
 }
