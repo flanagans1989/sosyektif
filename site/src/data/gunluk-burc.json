@@ -1,66 +1,66 @@
 {
-  "tarih": "2026-12-02",
+  "tarih": "2026-12-03",
   "uretenProvider": "gemini",
   "burclar": {
     "koc": {
-      "yorum": "Sevgili Koç, bugün enerjin öyle yüksek ki, kahvesiz bile dünyayı fethedebilirsin gibime geliyor. İş yerinde önüne çıkan ufak tefek aksilikleri sabırla değil, o meşhur hızınla çözüp günü zaferle kapatabilirsin.",
+      "yorum": "Sevgili Koç, bugün enerjin öyle yüksek ki, kahveni bile bitiremeden üç farklı işe koşturabilirsin. Aşk hayatında ise aceleci tavırları bir kenara bırakıp karşı tarafı dinlemek bugünün en akıllıca hamlesi olacak.",
       "sansliSayi": 7,
       "sansliRenk": "Kırmızı"
     },
     "boga": {
-      "yorum": "Bugün konfor alanından çıkmak istemezsen seni kimse suçlayamaz Boğa. İş ve kariyerde sağlam adımlar atmak için harika bir gün; biraz da kendini şımartıp güzel bir kahve molasını hak ettin.",
+      "yorum": "Canım Boğa, konfor alanından çıkmak bugün gözünü korkutmasın, ufak değişiklikler rutinine tatlı bir neşe katabilir. İş yerinde ise küçük detaylara takılmak yerine büyük resme odaklanmak enerjini korumanı sağlayacak.",
       "sansliSayi": 12,
       "sansliRenk": "Yeşil"
     },
     "ikizler": {
-      "yorum": "Telefonun susmuyor, aklın beş karış havada ama bu da senin charm'ın İkizler! İletişim trafiğinin yoğun olduğu bu günde yeni insanlarla tanışabilir, aşk hayatında keyifli sürprizlerle karşılaşabilirsin.",
-      "sansliSayi": 3,
+      "yorum": "Hey İkizler, telefonun susmuyor, zihnin ise aynı anda beş farklı sekme açık bilgisayar gibi çalışıyor. Sosyal ortamlarda yapacağın eğlenceli sohbetler günün en keyifli sürprizi olmaya aday.",
+      "sansliSayi": 23,
       "sansliRenk": "Sarı"
     },
     "yengec": {
-      "yorum": "İç sesine kulak vermek için birebir bir gün, sevgili Yengeç. Evinde kahveni yudumlarken yapacağın planlar, hem ruhuna iyi gelecek hem de uzun süredir ertelediğin işleri yoluna koymanı sağlayacak.",
+      "yorum": "Sevgili Yengeç, bugün iç sesine kulak vermek ve biraz evde kalarak kendi kabuğunda dinlenmek sana çok iyi gelecek. Akşam saatlerinde sevdiğin birinden alacağın tatlı bir mesaj tüm yorgunluğunu unutturabilir.",
       "sansliSayi": 4,
       "sansliRenk": "Gümüş"
     },
     "aslan": {
-      "yorum": "Işıkların üzerine çevrildiği bir gün seni bekliyor, görkemli Aslan. Sunumlar, toplantılar ya da sosyal ortamlar derken herkes senin karizmanı konuşacak; aşkta ise cesur adımlar atmaktan çekinme.",
+      "yorum": "Işıl ışıl parladığın bir gün, Aslan! Girdiğin her ortamda dikkatleri üzerine çekiyorsun, ancak iş ve kariyer konularında biraz daha ekip çalışmasına odaklanmak bugünkü başarını katlayacaktır.",
       "sansliSayi": 1,
       "sansliRenk": "Altın Sarısı"
     },
     "basak": {
-      "yorum": "Detaylar yine senden soruluyor sevgili Başak ama bugün biraz akışına bırakmayı denesen mi? İş yerindeki mükemmeliyetçiliğini bir kenara bırakıp akşam kendini ödüllendirmeyi unutma.",
-      "sansliSayi": 5,
+      "yorum": "Titiz Başak, masandaki o son dağınıklığı da topladıktan sonra nihayet derin bir nefes alabileceksin. Aşkta ise her şeyi mantık süzgecinden geçirmeyi bırakıp biraz akışına bırakmaya ne dersin?",
+      "sansliSayi": 15,
       "sansliRenk": "Lacivert"
     },
     "terazi": {
-      "yorum": "Karar vermenin zulüm olduğu o günlerden biri ama merak etme, estetik zevkin imdadına yetişecek. Aşkta romantik rüzgarlar esebilir, dengeleri korumak adına kendini çok fazla yorma.",
+      "yorum": "Kararsızlar kraliçesi/kralı Terazi, bugün iki seçenek arasında kalıp saatlerini harcama, ilk aklına gelen genellikle en doğru olandır. İlişkilerde ise dengeyi bulmak için bugünün yumuşak enerjisinden faydalanabilirsin.",
       "sansliSayi": 6,
       "sansliRenk": "Pembe"
     },
     "akrep": {
-      "yorum": "Gizemli hallerin yine 10 numara, sevgili Akrep. İçindeki sezgiler bugün sana kimin dost kimin düşman olduğunu adeta fısıldayacak; iş hayatında stratejik hamleler yapmak için doğru zamandasın.",
+      "yorum": "Gizemli Akrep, sezgilerin bugün adeta radar gibi çalışıyor, etrafındaki dönen dolapları hemen fark edebilirsin. Bu yoğun enerjiyi seni ileri taşıyacak yaratıcı projelere yönlendirmek harika bir fikir olabilir.",
       "sansliSayi": 9,
       "sansliRenk": "Bordo"
     },
     "yay": {
-      "yorum": "Macera ruhun yine kaşınıyor değil mi Yay? Yeni bir seyahat planı ya da farklı bir hobi edinmek için harika bir gün, enerjin çevrendekilere de neşe saçacak.",
-      "sansliSayi": 11,
+      "yorum": "Gezgin ruhlu Yay, bugün seyahat planları yapmak ya da yeni şeyler öğrenmek için sabırsızlanıyorsun. Günlük koşturmacalar arasında bile kendine macera yaratacak bir yol bulmayı başarıyorsun, ne mutlu sana!",
+      "sansliSayi": 19,
       "sansliRenk": "Mor"
     },
     "oglak": {
-      "yorum": "İşkolik genlerin bugün yine tavan yaptı sevgili Oğlak ama sorumlulukların arasında biraz kayboluyorsun sanki. Hedeflerine odaklanırken sağlığını ve dinlenmeyi de ihmal etme sakın.",
+      "yorum": "Disiplinli Oğlak, iş, güç derken kendini fazla hırpalıyor olabilirsin, bugün biraz molayı hak ettin. Akşama doğru uzun vadeli hedeflerini gözden geçirmek sana geleceğe dair taze bir motivasyon verecek.",
       "sansliSayi": 8,
       "sansliRenk": "Kahverengi"
     },
     "kova": {
-      "yorum": "Yine çığır açan fikirlerle dolusun, zeki Kova. Toplantılarda veya arkadaş gruplarında ortaya atacağın sıra dışı fikirler herkesin şaşırmasına ve hayran kalmasına neden olabilir.",
-      "sansliSayi": 17,
+      "yorum": "Yenilikçi Kova, aklına gelen çılgın fikirleri etrafındakilerle paylaşmak için sabırsızlanıyorsun. Teknolojiyle arandaki bağ güçlenirken, sosyal hayatında beklenmedik ve çok keyifli tanışmalar yaşanabilir.",
+      "sansliSayi": 11,
       "sansliRenk": "Mavi"
     },
     "balik": {
-      "yorum": "Hayal dünyanla gerçek hayat arasında mekik dokuyorsun bugün, hassas Balık. Sanatsal ilhamların pek bol, aşkta ise romantik ve naif paylaşımlar gününün en güzel anı olacak.",
-      "sansliSayi": 2,
-      "sansliRenk": "Deniz Mavisi"
+      "yorum": "Hayalperest Balık, bugün rüyalarla gerçekler birbirine karışabilir, dikkatini toplamakta zorlanabilirsin. Sanatsal faaliyetler, müzik ve meditasyon ruhunu beslemek için bugün birebir ilaç gibi gelecektir.",
+      "sansliSayi": 3,
+      "sansliRenk": "Deniz Yeşili"
     }
   }
 }

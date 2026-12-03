@@ -1,47 +1,42 @@
 {
-  "tarih": "2026-12-02",
+  "tarih": "2026-12-03",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1766,
-      "baslik": "İsveç Basın Özgürlüğü Yasası Onaylandı",
-      "metin": "İsveç meclisi, Basın Özgürlüğü Yasası'nı onaylayarak temel yasa olarak yürürlüğe koydu. Bu adım, konuşma ve basın özgürlüğü tarihinde dünyada atılmış ilk ve en önemli öncü adımlardan biri kabul ediliyor.",
-      "kategori": "tarih"
+      "yil": 1904,
+      "baslik": "Himalia'nın Keşfi",
+      "metin": "Jüpiter'in en büyük düzensiz uydusu Himalia, Kaliforniya'daki Lick Gözlemevinde Charles Dillon Perrine tarafından keşfedildi. Yaklaşık 140 kilometre çapındaki bu gök cismi, gezegenin en dikkat çekici uyduları arasında yer alıyor.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Himalia_(uydu)"
     },
     {
-      "yil": 1901,
-      "baslik": "King Camp Gillette Jiletin Patentini Aldı",
-      "metin": "Girişimci ve mucit King Camp Gillette, modern tıraşta dönüm noktası olan jiletin patentini aldı. Bu pratik buluş, kısa sürede milyonlarca insanın günlük bakım rutininin vazgeçilmezi haline geldi.",
+      "yil": 1910,
+      "baslik": "Modern Neon Işıklandırma",
+      "metin": "Modern neon ışıklandırma ilk kez Georges Claude tarafından Paris Motor Show'da sergilendi. Bu göz alıcı buluş, kısa sürede şehirlerin ve tabelaların estetiğini tamamen değiştirdi.",
       "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/King_Camp_Gillette"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Neon"
     },
     {
-      "yil": 1909,
-      "baslik": "İlk Yapay Plastik Bakalit'in Patenti Alındı",
-      "metin": "Leo Hendrik Baekeland, tamamen sentetik ilk yapay plastik olan bakalit'in patentini aldı. Bu mucizevi malzeme, modern endüstrinin ve günlük hayatın şekillenmesinde çığır açtı.",
-      "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Leo_Hendrik_Baekeland"
-    },
-    {
-      "yil": 1927,
-      "baslik": "Ford Model A Görücüye Çıktı",
-      "metin": "Ford Motor Company, tam 18 yıl sonra piyasaya sürdüğü ilk yeni otomobili olan Model A'nın ikinci versiyonunu tanıttı. Milyonların sevgisini kazanan efsanevi Model T'nin ardından gelen bu araç, otomotiv dünyasında büyük yankı uyandırdı.",
-      "kategori": "icat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Ford_Motor_Company"
-    },
-    {
-      "yil": 1942,
-      "baslik": "Chicago'da İlk Kontrollü Nükleer Reaksiyon",
-      "metin": "Şikago'daki bilim insanları, insanlık tarihinin ilk kontrollü zincirleme atomik reaksiyonunu gerçekleştirdi. Bu kritik gelişme, nükleer enerjinin kapılarını aralayan en önemli bilimsel adımlardan biri olarak kayıtlara geçti.",
+      "yil": 1967,
+      "baslik": "İlk Kalp Nakli",
+      "metin": "Cape Town'daki Groote Schuur Hastanesinde, Christiaan Barnard başkanlığındaki bir nakil ekibi bir insan üzerinde ilk kalp naklini gerçekleştirdi. Operasyon tarihe geçerken, nakil yapılan hasta 18 gün yaşayabildi.",
       "kategori": "bilim",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Chicago"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Cape_Town"
     },
     {
-      "yil": 1982,
-      "baslik": "İlk Yapay Kalp Barney Clark'a Takıldı",
-      "metin": "Dr. Robert K. Jarvik tarafından geliştirilen ilk yapay kalp, Barney Clark adlı hastaya başarıyla nakledildi. Bu tarihi operasyon, tıp dünyasında yapay organ kullanımında devrim niteliğinde bir dönüm noktası oldu.",
-      "kategori": "bilim"
+      "yil": 1973,
+      "baslik": "Pioneer 10",
+      "metin": "Pioneer programı kapsamında uzaya gönderilen Pioneer 10 uzay aracı, Jüpiter'in ilk yakın plan görüntülerini yeryüzüne geri gönderdi. Bu görüntüler, dev gezegenin yapısının anlaşılmasında dönüm noktası oldu.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Pioneer_program%C4%B1"
+    },
+    {
+      "yil": 2014,
+      "baslik": "Hayabusa 2",
+      "metin": "Japon uzay ajansı JAXA, asteroitlerden kaya örnekleri toplamak amacıyla uzay kaşifi Hayabusa 2'yi Tanegashima Uzay Merkezi'nden fırlattı. Bu görev, Haziran 2010'da asteroit numuneleri toplayan ilk Hayabusa görevinin ardılı olarak hayata geçirildi.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Hayabusa_2"
     }
   ]
 }
