@@ -1,9 +1,12 @@
 {
-  "tarih": "2026-12-03T05:03:01.377Z",
+  "tarih": "2026-12-04T05:03:34.157Z",
   "basarili": true,
   "uretilenIcerikSayisi": 1,
-  "otomatikYayinlanan": 0,
-  "onayaDusen": 1,
-  "reddedilen": 0,
-  "hatalar": []
+  "otomatikYayinlanan": 1,
+  "onayaDusen": 0,
+  "reddedilen": 2,
+  "hatalar": [
+    "Yasemin Ergene: uygun değil: Yaşayan gerçek bir kişinin kendisi konu odağı olamaz.",
+    "2023 Kahramanmaraş depremleri: uygun değil: Afetler, depremler ve güncel felaketler içerik politikamız gereği uygun değildir."
+  ]
 }
