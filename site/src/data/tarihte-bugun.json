@@ -1,42 +1,48 @@
 {
-  "tarih": "2026-12-03",
+  "tarih": "2026-12-04",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1904,
-      "baslik": "Himalia'nın Keşfi",
-      "metin": "Jüpiter'in en büyük düzensiz uydusu Himalia, Kaliforniya'daki Lick Gözlemevinde Charles Dillon Perrine tarafından keşfedildi. Yaklaşık 140 kilometre çapındaki bu gök cismi, gezegenin en dikkat çekici uyduları arasında yer alıyor.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Himalia_(uydu)"
-    },
-    {
-      "yil": 1910,
-      "baslik": "Modern Neon Işıklandırma",
-      "metin": "Modern neon ışıklandırma ilk kez Georges Claude tarafından Paris Motor Show'da sergilendi. Bu göz alıcı buluş, kısa sürede şehirlerin ve tabelaların estetiğini tamamen değiştirdi.",
-      "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Neon"
-    },
-    {
-      "yil": 1967,
-      "baslik": "İlk Kalp Nakli",
-      "metin": "Cape Town'daki Groote Schuur Hastanesinde, Christiaan Barnard başkanlığındaki bir nakil ekibi bir insan üzerinde ilk kalp naklini gerçekleştirdi. Operasyon tarihe geçerken, nakil yapılan hasta 18 gün yaşayabildi.",
+      "yil": 1639,
+      "baslik": "Venüs Geçişinin İlk Gözlemi",
+      "metin": "Jeremiah Horrocks ve William Crabtree, Dünya'dan Venüs geçişinin ilk başarılı gözlemini gerçekleştirdiler. Horrocks aynı zamanda Ay'ın Dünya çevresinde eliptik bir yörüngede hareket ettiğini kanıtlayan ilk kişiydi.",
       "kategori": "bilim",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Cape_Town"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Jeremiah_Horrocks"
     },
     {
-      "yil": 1973,
-      "baslik": "Pioneer 10",
-      "metin": "Pioneer programı kapsamında uzaya gönderilen Pioneer 10 uzay aracı, Jüpiter'in ilk yakın plan görüntülerini yeryüzüne geri gönderdi. Bu görüntüler, dev gezegenin yapısının anlaşılmasında dönüm noktası oldu.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Pioneer_program%C4%B1"
+      "yil": 1791,
+      "baslik": "Dünyanın İlk Pazar Günü Gazetesi",
+      "metin": "Dünyanın ilk pazar günü gazetesi olan The Observer'ın ilk sayısı yayımlandı. Günümüzde de yayımlanmaya devam eden gazete, liberal ve sosyal demokrat çizgisiyle biliniyor.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/The_Observer"
     },
     {
-      "yil": 2014,
-      "baslik": "Hayabusa 2",
-      "metin": "Japon uzay ajansı JAXA, asteroitlerden kaya örnekleri toplamak amacıyla uzay kaşifi Hayabusa 2'yi Tanegashima Uzay Merkezi'nden fırlattı. Bu görev, Haziran 2010'da asteroit numuneleri toplayan ilk Hayabusa görevinin ardılı olarak hayata geçirildi.",
+      "yil": 1859,
+      "baslik": "Mekteb-i Mülkiye'nin Kuruluşu",
+      "metin": "Osmanlı Devleti döneminde sivil yönetici sınıfını yetiştirmek amacıyla Mekteb-i Mülkiye kuruldu. Bu köklü kurum günümüzde Ankara Üniversitesi Siyasal Bilgiler Fakültesi adıyla eğitim vermeye devam etmektedir.",
+      "kategori": "tarih",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Ankara_%C3%9Cniversitesi_Siyasal_Bilgiler_Fak%C3%BCltesi"
+    },
+    {
+      "yil": 1909,
+      "baslik": "Montreal Canadiens Buz Hokeyi Kulübü",
+      "metin": "Dünyanın yaşayan en eski profesyonel hokey kulübü olan Montreal Canadiens Buz Hokeyi Kulübü, ülkenin ulusal hokey birliğinin patentli üyesi olarak kuruldu. Kulüp günümüzde National Hockey League bünyesinde mücadele etmektedir.",
+      "kategori": "spor"
+    },
+    {
+      "yil": 1955,
+      "baslik": "Türkiye'nin İlk Elektrikli Treni",
+      "metin": "Türkiye'de ilk elektrikli tren, İstanbul'da Sirkeci Garı ile Halkalı Tren İstasyonu arasında çalışmaya başladı. Bu seferlerle birlikte şehir içi ulaşımda yepyeni bir dönem resmi olarak açılmış oldu.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye"
+    },
+    {
+      "yil": 1998,
+      "baslik": "Uluslararası Uzay İstasyonu'nun Unity Modülü",
+      "metin": "Uluslararası Uzay İstasyonu'nun ikinci modülü olan Unity Modülü uzaya fırlatıldı. Boeing tarafından alüminyumdan inşa edilen bu silindirik modül, yörüngedeki bileşenler arasında kritik bir bağlantı görevi görüyor.",
       "kategori": "uzay",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Hayabusa_2"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Unity_(ISS_module)"
     }
   ]
 }
