@@ -2676,5 +2676,17 @@
       }
     },
     "reelIdleri": {}
+  },
+  "michael-caine-hakkinda-bilmediginiz-6-sasirtici-gercek": {
+    "eklendi": "2026-12-04T05:04:14.939Z",
+    "kanallar": {
+      "bluesky": {
+        "durum": "ok",
+        "deneme": 1,
+        "sonDeneme": "2026-12-04T05:04:15.712Z",
+        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n3szbge2e62w"
+      }
+    },
+    "reelIdleri": {}
   }
 }
