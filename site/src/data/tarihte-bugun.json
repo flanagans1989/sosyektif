@@ -1,48 +1,49 @@
 {
-  "tarih": "2026-12-04",
+  "tarih": "2026-12-05",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1639,
-      "baslik": "Venüs Geçişinin İlk Gözlemi",
-      "metin": "Jeremiah Horrocks ve William Crabtree, Dünya'dan Venüs geçişinin ilk başarılı gözlemini gerçekleştirdiler. Horrocks aynı zamanda Ay'ın Dünya çevresinde eliptik bir yörüngede hareket ettiğini kanıtlayan ilk kişiydi.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Jeremiah_Horrocks"
-    },
-    {
-      "yil": 1791,
-      "baslik": "Dünyanın İlk Pazar Günü Gazetesi",
-      "metin": "Dünyanın ilk pazar günü gazetesi olan The Observer'ın ilk sayısı yayımlandı. Günümüzde de yayımlanmaya devam eden gazete, liberal ve sosyal demokrat çizgisiyle biliniyor.",
-      "kategori": "sanat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/The_Observer"
-    },
-    {
-      "yil": 1859,
-      "baslik": "Mekteb-i Mülkiye'nin Kuruluşu",
-      "metin": "Osmanlı Devleti döneminde sivil yönetici sınıfını yetiştirmek amacıyla Mekteb-i Mülkiye kuruldu. Bu köklü kurum günümüzde Ankara Üniversitesi Siyasal Bilgiler Fakültesi adıyla eğitim vermeye devam etmektedir.",
-      "kategori": "tarih",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Ankara_%C3%9Cniversitesi_Siyasal_Bilgiler_Fak%C3%BCltesi"
-    },
-    {
-      "yil": 1909,
-      "baslik": "Montreal Canadiens Buz Hokeyi Kulübü",
-      "metin": "Dünyanın yaşayan en eski profesyonel hokey kulübü olan Montreal Canadiens Buz Hokeyi Kulübü, ülkenin ulusal hokey birliğinin patentli üyesi olarak kuruldu. Kulüp günümüzde National Hockey League bünyesinde mücadele etmektedir.",
-      "kategori": "spor"
-    },
-    {
-      "yil": 1955,
-      "baslik": "Türkiye'nin İlk Elektrikli Treni",
-      "metin": "Türkiye'de ilk elektrikli tren, İstanbul'da Sirkeci Garı ile Halkalı Tren İstasyonu arasında çalışmaya başladı. Bu seferlerle birlikte şehir içi ulaşımda yepyeni bir dönem resmi olarak açılmış oldu.",
+      "yil": 1492,
+      "baslik": "Kristof Kolomb'un Hispanyola Adası'nı Keşfi",
+      "metin": "Cenevizli kâşif Kristof Kolomb, Atlantik Okyanusu üzerinden gerçekleştirdiği tarihi seferinde Hispanyola adasına ulaştı. Bu keşif, hem coğrafi keşifler çağını derinleştirdi hem de Amerika kıtasının kaderini belirleyen kolonizasyon sürecini başlattı.",
       "kategori": "kesif",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/T%C3%BCrkiye"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Kristof_Kolomb"
     },
     {
-      "yil": 1998,
-      "baslik": "Uluslararası Uzay İstasyonu'nun Unity Modülü",
-      "metin": "Uluslararası Uzay İstasyonu'nun ikinci modülü olan Unity Modülü uzaya fırlatıldı. Boeing tarafından alüminyumdan inşa edilen bu silindirik modül, yörüngedeki bileşenler arasında kritik bir bağlantı görevi görüyor.",
+      "yil": 1766,
+      "baslik": "Müzayedeci James Christie'nin İlk Satışı",
+      "metin": "İskoç müzayedeci James Christie, Londra'da ilk açık artırma satışını gerçekleştirdi. Bu girişim, ilerleyen yıllarda dünyanın en köklü ve tanınmış sanat müzayede kuruluşlarından biri olan Christie's'e dönüştü.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/James_Christie_(auctioneer)"
+    },
+    {
+      "yil": 1901,
+      "baslik": "Animasyon Sinemasının Öncüsü Walt Disney'in Doğumu",
+      "metin": "Çizgi film endüstrisini baştan aşağı değiştiren Amerikalı yapımcı, yönetmen ve animatör Walt Disney dünyaya geldi. Geliştirdiği yenilikçi tekniklerle devasa bir eğlence imparatorluğunun temellerini attı.",
+      "kategori": "dogum",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Walt_Disney"
+    },
+    {
+      "yil": 1901,
+      "baslik": "Belirsizlik İlkesi'nin Mimarı Werner Heisenberg'in Doğumu",
+      "metin": "Kuantum mekaniğinin kurucularından Nobel ödüllü Alman teorik fizikçi Werner Heisenberg doğdu. Kendi adıyla anılan Belirsizlik İlkesi sayesinde modern fiziğin atom altı dünyayı kavrayış biçimini kökten değiştirdi.",
+      "kategori": "dogum",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Werner_Heisenberg"
+    },
+    {
+      "yil": 1921,
+      "baslik": "İngiltere'de Kadın Futboluna 50 Yıl Süren Saha Yasağı",
+      "metin": "İngiltere Futbol Federasyonu, kadın futbol takımlarının lig sahalarında maç yapmasını resmen yasakladı. Oldukça şaşırtıcı olan bu katı yasak tam 50 yıl boyunca yürürlükte kaldı.",
+      "kategori": "spor",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/The_Football_Association"
+    },
+    {
+      "yil": 2016,
+      "baslik": "Türkiye'nin Yüksek Çözünürlüklü Uydusu Göktürk-1 Fırlatıldı",
+      "metin": "Türkiye'ye ait Göktürk-1 uydusu, Fransız Guyanası'ndan uzaya fırlatıldı. Millî Savunma Bakanlığı için TUSAŞ ve Aselsan'ın teknoloji girdisiyle geliştirilen yer gözlem uydusu, 0,5 metreye kadar ayrıntı yakalayabilen yüksek çözünürlüklü optik donanımıyla göreve başladı.",
       "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Unity_(ISS_module)"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/G%C3%B6kt%C3%BCrk-1"
     }
   ]
 }
