@@ -1,49 +1,63 @@
 {
-  "tarih": "2026-12-05",
+  "tarih": "2026-12-06",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1492,
-      "baslik": "Kristof Kolomb'un Hispanyola Adası'nı Keşfi",
-      "metin": "Cenevizli kâşif Kristof Kolomb, Atlantik Okyanusu üzerinden gerçekleştirdiği tarihi seferinde Hispanyola adasına ulaştı. Bu keşif, hem coğrafi keşifler çağını derinleştirdi hem de Amerika kıtasının kaderini belirleyen kolonizasyon sürecini başlattı.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Kristof_Kolomb"
-    },
-    {
-      "yil": 1766,
-      "baslik": "Müzayedeci James Christie'nin İlk Satışı",
-      "metin": "İskoç müzayedeci James Christie, Londra'da ilk açık artırma satışını gerçekleştirdi. Bu girişim, ilerleyen yıllarda dünyanın en köklü ve tanınmış sanat müzayede kuruluşlarından biri olan Christie's'e dönüştü.",
+      "yil": 1768,
+      "baslik": "Encyclopædia Britannica'nın İlk Baskısı Yayımlandı",
+      "metin": "Dünyanın en uzun süredir yayımlanan İngilizce genel kültür ansiklopedisi olan Encyclopædia Britannica, ilk kez İskoçya'nın Edinburgh kentinde basıldı. Eğitimli yetişkinleri hedefleyen bu anıtsal çalışma, modern ansiklopedizmin ve bilgi derleme kültürünün en saygın referanslarından biri oldu.",
       "kategori": "sanat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/James_Christie_(auctioneer)"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica"
     },
     {
-      "yil": 1901,
-      "baslik": "Animasyon Sinemasının Öncüsü Walt Disney'in Doğumu",
-      "metin": "Çizgi film endüstrisini baştan aşağı değiştiren Amerikalı yapımcı, yönetmen ve animatör Walt Disney dünyaya geldi. Geliştirdiği yenilikçi tekniklerle devasa bir eğlence imparatorluğunun temellerini attı.",
-      "kategori": "dogum",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Walt_Disney"
+      "yil": 1877,
+      "baslik": "Thomas Edison İlk Ses Kaydını Gerçekleştirdi",
+      "metin": "Amerikalı ünlü mucit Thomas Edison, geliştirdiği cihazla tarihin ilk ses kaydını başarıyla gerçekleştirdi. Kitle iletişiminden aydınlatmaya kadar pek çok alanda çığır açan Edison, insan sesini kaydedip yeniden dinlenebilir kılarak yepyeni bir teknolojik çağ başlattı.",
+      "kategori": "icat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Thomas_Edison"
     },
     {
-      "yil": 1901,
-      "baslik": "Belirsizlik İlkesi'nin Mimarı Werner Heisenberg'in Doğumu",
-      "metin": "Kuantum mekaniğinin kurucularından Nobel ödüllü Alman teorik fizikçi Werner Heisenberg doğdu. Kendi adıyla anılan Belirsizlik İlkesi sayesinde modern fiziğin atom altı dünyayı kavrayış biçimini kökten değiştirdi.",
-      "kategori": "dogum",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Werner_Heisenberg"
+      "yil": 1897,
+      "baslik": "Londra Dünyanın İlk Ruhsatlı Taksilerine Ev Sahipliği Yaptı",
+      "metin": "İngiltere'nin başkenti Londra, dünyada resmî lisansa sahip taksilerin hizmet vermeye başladığı ilk şehir oldu. Yolculara kişiye özel ve noktadan noktaya ulaşım imkânı sunan bu sistem, modern şehir içi toplu taşıma anlayışında küresel bir standardın temelini attı.",
+      "kategori": "tarih",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Taxi"
     },
     {
-      "yil": 1921,
-      "baslik": "İngiltere'de Kadın Futboluna 50 Yıl Süren Saha Yasağı",
-      "metin": "İngiltere Futbol Federasyonu, kadın futbol takımlarının lig sahalarında maç yapmasını resmen yasakladı. Oldukça şaşırtıcı olan bu katı yasak tam 50 yıl boyunca yürürlükte kaldı.",
+      "yil": 1912,
+      "baslik": "Kraliçe Nefertiti'nin Büstü Amarna'da Keşfedildi",
+      "metin": "Antik Mısır Firavunu Akhenaton'un eşi Nefertiti'ye ait sıva kaplı kireçtaşı büst, Mısır'ın Amarna antik kentinde gün yüzüne çıkarıldı. İnce işçiliği ve estetiğiyle antik sanatın en ikonik başyapıtlarından biri sayılan büst, keşfedildikten sonra sergilenmek üzere Almanya'ya götürüldü.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
+    },
+    {
+      "yil": 1922,
+      "baslik": "İnsülin İlk Kez Hastalar Üzerinde Denendi",
+      "metin": "Kan şekerini düşürücü etkisiyle bilinen polipeptit yapılı insülin hormonu, Kanada'da ilk defa hastanedeki hastalar üzerinde test edildi. Vücuttaki karbonhidrat metabolizmasını düzenleyen bu hormonun klinik kullanımı, tıp dünyasında diyabet tedavisinin kaderini değiştirdi.",
+      "kategori": "bilim",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/%C4%B0ns%C3%BClin"
+    },
+    {
+      "yil": 1956,
+      "baslik": "Sandra Morgan Avustralya'nın En Genç Olimpiyat Şampiyonu Oldu",
+      "metin": "Melbourne Olimpiyat Oyunları'nda mücadele eden 14 yaşındaki yüzücü Sandra Morgan altın madalyanın sahibi oldu. Genç sporcu bu zaferiyle, olimpiyat tarihinde altın madalya kazanan en genç Avustralyalı unvanını elde etti.",
       "kategori": "spor",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/The_Football_Association"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
     },
     {
-      "yil": 2016,
-      "baslik": "Türkiye'nin Yüksek Çözünürlüklü Uydusu Göktürk-1 Fırlatıldı",
-      "metin": "Türkiye'ye ait Göktürk-1 uydusu, Fransız Guyanası'ndan uzaya fırlatıldı. Millî Savunma Bakanlığı için TUSAŞ ve Aselsan'ın teknoloji girdisiyle geliştirilen yer gözlem uydusu, 0,5 metreye kadar ayrıntı yakalayabilen yüksek çözünürlüklü optik donanımıyla göreve başladı.",
+      "yil": 1989,
+      "baslik": "BBC, Doctor Who'nun Klasik Serisini Yayından Kaldırdı",
+      "metin": "BBC, dünyanın en uzun soluklu bilimkurgu dizisi olan Doctor Who'yu yayından kaldırarak 26 yıllık klasik seriyi sonlandırdı. Zaman Lordu'nun maceraları ekrana uzun bir ara verse de önce 1996'daki bir televizyon filmiyle, ardından da 2005'te başlayan modern seriyle yeniden doğdu.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/BBC"
+    },
+    {
+      "yil": 2006,
+      "baslik": "Mars Global Surveyor Mars'ta Sıvı Su İzleri Buldu",
+      "metin": "NASA, Mars Global Surveyor uzay aracının çektiği ve Mars yüzeyinde sıvı su bulunabileceğine işaret eden fotoğrafları kamuoyuyla paylaştı. Kızıl Gezegen'deki su akıntılarına dair elde edilen bu güçlü bulgular, dünya dışı yaşam arayışlarına yepyeni bir ivme kazandırdı.",
       "kategori": "uzay",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/G%C3%B6kt%C3%BCrk-1"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/NASA"
     }
   ]
 }
