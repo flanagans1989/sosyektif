@@ -1,63 +1,49 @@
 {
-  "tarih": "2026-12-06",
+  "tarih": "2026-12-07",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1768,
-      "baslik": "Encyclopædia Britannica'nın İlk Baskısı Yayımlandı",
-      "metin": "Dünyanın en uzun süredir yayımlanan İngilizce genel kültür ansiklopedisi olan Encyclopædia Britannica, ilk kez İskoçya'nın Edinburgh kentinde basıldı. Eğitimli yetişkinleri hedefleyen bu anıtsal çalışma, modern ansiklopedizmin ve bilgi derleme kültürünün en saygın referanslarından biri oldu.",
+      "yil": 1732,
+      "baslik": "Londra'daki Ünlü Royal Opera House Kapılarını Açtı",
+      "metin": "İngiltere'nin başkenti Londra'nın Covent Garden bölgesinde inşa edilen prestijli tiyatro binası Royal Opera House kapılarını sanatseverlere açtı. Tarihi yapı, zamanla dünyaca ünlü The Royal Opera ve The Royal Ballet topluluklarının ana sahnesi konumuna geldi.",
       "kategori": "sanat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Royal_Opera_House"
     },
     {
-      "yil": 1877,
-      "baslik": "Thomas Edison İlk Ses Kaydını Gerçekleştirdi",
-      "metin": "Amerikalı ünlü mucit Thomas Edison, geliştirdiği cihazla tarihin ilk ses kaydını başarıyla gerçekleştirdi. Kitle iletişiminden aydınlatmaya kadar pek çok alanda çığır açan Edison, insan sesini kaydedip yeniden dinlenebilir kılarak yepyeni bir teknolojik çağ başlattı.",
+      "yil": 1842,
+      "baslik": "New York Filarmoni Orkestrası İlk Konserini Verdi",
+      "metin": "Ureli Corelli Hill tarafından kurulan New York Filarmoni Orkestrası dinleyicileriyle ilk kez buluştu. Amerika Birleşik Devletleri merkezli bu köklü topluluk, müzik tarihinin en saygın senfoni orkestralarından biri olma yolundaki ilk adımını attı.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/New_York_Philharmonic"
+    },
+    {
+      "yil": 1963,
+      "baslik": "Televizyonda İlk Kez \"Anında Tekrar\" Teknolojisi Kullanıldı",
+      "metin": "ABD'nin Philadelphia kentinde oynanan Army-Navy Amerikan futbolu maçında ilk kez anında tekrar (instant replay) teknolojisi ekranlara geldi. Canlı yayında gerçekleşen bir olayın hemen ardından yeniden gösterilmesini sağlayan bu yenilik, spor yayıncılığında yeni bir dönem başlattı.",
       "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Thomas_Edison"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Instant_replay"
     },
     {
-      "yil": 1897,
-      "baslik": "Londra Dünyanın İlk Ruhsatlı Taksilerine Ev Sahipliği Yaptı",
-      "metin": "İngiltere'nin başkenti Londra, dünyada resmî lisansa sahip taksilerin hizmet vermeye başladığı ilk şehir oldu. Yolculara kişiye özel ve noktadan noktaya ulaşım imkânı sunan bu sistem, modern şehir içi toplu taşıma anlayışında küresel bir standardın temelini attı.",
-      "kategori": "tarih",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Taxi"
-    },
-    {
-      "yil": 1912,
-      "baslik": "Kraliçe Nefertiti'nin Büstü Amarna'da Keşfedildi",
-      "metin": "Antik Mısır Firavunu Akhenaton'un eşi Nefertiti'ye ait sıva kaplı kireçtaşı büst, Mısır'ın Amarna antik kentinde gün yüzüne çıkarıldı. İnce işçiliği ve estetiğiyle antik sanatın en ikonik başyapıtlarından biri sayılan büst, keşfedildikten sonra sergilenmek üzere Almanya'ya götürüldü.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Nefertiti_Bust"
-    },
-    {
-      "yil": 1922,
-      "baslik": "İnsülin İlk Kez Hastalar Üzerinde Denendi",
-      "metin": "Kan şekerini düşürücü etkisiyle bilinen polipeptit yapılı insülin hormonu, Kanada'da ilk defa hastanedeki hastalar üzerinde test edildi. Vücuttaki karbonhidrat metabolizmasını düzenleyen bu hormonun klinik kullanımı, tıp dünyasında diyabet tedavisinin kaderini değiştirdi.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/%C4%B0ns%C3%BClin"
-    },
-    {
-      "yil": 1956,
-      "baslik": "Sandra Morgan Avustralya'nın En Genç Olimpiyat Şampiyonu Oldu",
-      "metin": "Melbourne Olimpiyat Oyunları'nda mücadele eden 14 yaşındaki yüzücü Sandra Morgan altın madalyanın sahibi oldu. Genç sporcu bu zaferiyle, olimpiyat tarihinde altın madalya kazanan en genç Avustralyalı unvanını elde etti.",
-      "kategori": "spor",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/1956_Summer_Olympics"
-    },
-    {
-      "yil": 1989,
-      "baslik": "BBC, Doctor Who'nun Klasik Serisini Yayından Kaldırdı",
-      "metin": "BBC, dünyanın en uzun soluklu bilimkurgu dizisi olan Doctor Who'yu yayından kaldırarak 26 yıllık klasik seriyi sonlandırdı. Zaman Lordu'nun maceraları ekrana uzun bir ara verse de önce 1996'daki bir televizyon filmiyle, ardından da 2005'te başlayan modern seriyle yeniden doğdu.",
-      "kategori": "sanat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/BBC"
-    },
-    {
-      "yil": 2006,
-      "baslik": "Mars Global Surveyor Mars'ta Sıvı Su İzleri Buldu",
-      "metin": "NASA, Mars Global Surveyor uzay aracının çektiği ve Mars yüzeyinde sıvı su bulunabileceğine işaret eden fotoğrafları kamuoyuyla paylaştı. Kızıl Gezegen'deki su akıntılarına dair elde edilen bu güçlü bulgular, dünya dışı yaşam arayışlarına yepyeni bir ivme kazandırdı.",
+      "yil": 1972,
+      "baslik": "Apollo 17 Son İnsanlı Ay Görevi İçin Yola Çıktı",
+      "metin": "NASA'nın Apollo programı kapsamındaki son insanlı Ay görevi olan Apollo 17 uzay yolculuğuna başladı. Eugene Cernan ve Harrison Schmitt'in Ay yüzeyinde yürüdüğü bu tarihi uçuş, insanların Ay'a ayak bastığı ve alçak Dünya yörüngesinin ötesine geçtiği son görev oldu.",
       "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/NASA"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Apollo_17"
+    },
+    {
+      "yil": 1995,
+      "baslik": "Galileo Uzay Aracı Jüpiter'e Ulaştı",
+      "metin": "NASA'nın insansız uzay araştırma aracı Galileo, altı yılı aşkın bir yolculuğun ardından Jüpiter'e vardı. Adını ünlü İtalyan gökbilimci Galileo Galilei'den alan uzay aracı, dev gaz gezegenini ve uydularını incelemek üzere yörüngede kritik araştırmalara başladı.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
+    },
+    {
+      "yil": 2002,
+      "baslik": "Azra Akın Dünya Güzeli Seçildi",
+      "metin": "Londra'da 51'incisi düzenlenen Dünya Güzellik Yarışması'nda Türkiye Güzeli Azra Akın birinci seçilerek Dünya Güzeli unvanını kazandı. İngiltere'nin başkentinde gerçekleşen organizasyon, Türkiye için unutulmaz bir başarıya sahne oldu.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Londra"
     }
   ]
 }
