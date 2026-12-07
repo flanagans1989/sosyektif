@@ -1,23 +1,5 @@
 [
   {
-    "parmakIzi": "ahmet nazif zorlu",
-    "baslik": "Ahmet Nazif Zorlu",
-    "sebep": "uygun değil: Yaşayan gerçek bir kişi olduğu için konu odak olarak uygun değildir.",
-    "tarih": "2026-11-04T05:01:36.969Z"
-  },
-  {
-    "parmakIzi": "2027 uefa ülkeler sıralaması",
-    "baslik": "2027 UEFA ülkeler sıralaması",
-    "sebep": "\"UEFA ülkeler sıralaması\" daha önce işlendi",
-    "tarih": "2026-11-05T05:01:35.110Z"
-  },
-  {
-    "parmakIzi": "emre belözoğlu",
-    "baslik": "Emre Belözoğlu",
-    "sebep": "uygun değil: Yaşayan gerçek kişi olduğu için içerik oluşturulamaz",
-    "tarih": "2026-11-05T05:01:38.426Z"
-  },
-  {
     "parmakIzi": "fatma betül sayan kaya",
     "baslik": "Fatma Betül Sayan Kaya",
     "sebep": "uygun değil: Yaşayan gerçek bir siyasetçi ve kişi odağı olduğu için site kurallarına uygun değil.",
@@ -220,5 +202,11 @@
     "baslik": "2023 Kahramanmaraş depremleri",
     "sebep": "uygun değil: Afetler, depremler ve güncel felaketler içerik politikamız gereği uygun değildir.",
     "tarih": "2026-12-04T05:01:35.292Z"
+  },
+  {
+    "parmakIzi": "leroy sané",
+    "baslik": "Leroy Sané",
+    "sebep": "uygun değil: Yaşayan gerçek bir kişi (sporcu) odaklı başlık.",
+    "tarih": "2026-12-07T05:01:41.782Z"
   }
 ]
