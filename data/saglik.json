@@ -1,5 +1,5 @@
 {
-  "sonDenetim": "2026-12-07T06:01:29.044Z",
+  "sonDenetim": "2026-12-07T06:17:34.964Z",
   "toplamKontrol": 49,
   "sorunlar": {
     "onay-bekleyen": {
@@ -22,11 +22,11 @@
       "detay": "Unsplash: UNSPLASH_ACCESS_KEY tanımlı değil (yedek kaynak, zorunlu değil).",
       "ilkGorulme": "2026-09-13T18:46:39.852Z"
     },
-    "site-veri-frankfurter": {
-      "alan": "Ekodektif verileri",
+    "telegram-admin": {
+      "alan": "Telegram",
       "durum": "hata",
-      "detay": "Frankfurter (ECB): 522 <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"no-js ie7 oldie\" lang=\"en-US\"> <![endi",
-      "ilkGorulme": "2026-12-07T06:01:29.044Z"
+      "detay": "Admin sohbeti: erişilemedi",
+      "ilkGorulme": "2026-12-07T06:17:34.964Z"
     },
     "kanal-telegram": {
       "alan": "Sosyal kanallar",
