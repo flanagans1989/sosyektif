@@ -1,11 +1,5 @@
 [
   {
-    "parmakIzi": "fatma betül sayan kaya",
-    "baslik": "Fatma Betül Sayan Kaya",
-    "sebep": "uygun değil: Yaşayan gerçek bir siyasetçi ve kişi odağı olduğu için site kurallarına uygun değil.",
-    "tarih": "2026-11-07T05:01:48.591Z"
-  },
-  {
     "parmakIzi": "çiğdem karaaslan",
     "baslik": "Çiğdem Karaaslan",
     "sebep": "uygun değil: Yaşayan gerçek bir siyasi figür.",
@@ -208,5 +202,23 @@
     "baslik": "Leroy Sané",
     "sebep": "uygun değil: Yaşayan gerçek bir kişi (sporcu) odaklı başlık.",
     "tarih": "2026-12-07T05:01:41.782Z"
+  },
+  {
+    "parmakIzi": "cumhuriyetçi türk partisi",
+    "baslik": "Cumhuriyetçi Türk Partisi",
+    "sebep": "uygun değil: Siyaset ve siyasi partiler içerik politikamız gereği uygun değildir.",
+    "tarih": "2026-12-08T05:02:06.983Z"
+  },
+  {
+    "parmakIzi": "sıla usar i̇ncirli",
+    "baslik": "Sıla Usar İncirli",
+    "sebep": "uygun değil: Yaşayan bir siyasetçi olması nedeniyle site politikalarına aykırıdır.",
+    "tarih": "2026-12-08T05:02:16.619Z"
+  },
+  {
+    "parmakIzi": "2026 kuzey kıbrıs türk cumhuriyeti genel seçimleri",
+    "baslik": "2026 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri",
+    "sebep": "uygun değil: Siyaset ve seçimlerle ilgili konular sitenin yayın politikasına ve kurallarına uygun değildir.",
+    "tarih": "2026-12-08T05:02:17.586Z"
   }
 ]
