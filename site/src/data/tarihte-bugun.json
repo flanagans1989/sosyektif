@@ -1,49 +1,42 @@
 {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-08",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1732,
-      "baslik": "Londra'daki Ünlü Royal Opera House Kapılarını Açtı",
-      "metin": "İngiltere'nin başkenti Londra'nın Covent Garden bölgesinde inşa edilen prestijli tiyatro binası Royal Opera House kapılarını sanatseverlere açtı. Tarihi yapı, zamanla dünyaca ünlü The Royal Opera ve The Royal Ballet topluluklarının ana sahnesi konumuna geldi.",
+      "yil": 1660,
+      "baslik": "İngiltere Sahhnelerinde Profesyonel Kadın Oyuncu",
+      "metin": "Margaret Hughes, İngiliz tiyatro sahnesinde profesyonel olarak yer alan ilk kadın oyuncu olarak kayıtlara geçti. Sanatçının bu performansı, tiyatro tarihinde kadınların sahnede yer alması adına bir dönüm noktası oldu.",
       "kategori": "sanat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Royal_Opera_House"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Margaret_Hughes"
     },
     {
-      "yil": 1842,
-      "baslik": "New York Filarmoni Orkestrası İlk Konserini Verdi",
-      "metin": "Ureli Corelli Hill tarafından kurulan New York Filarmoni Orkestrası dinleyicileriyle ilk kez buluştu. Amerika Birleşik Devletleri merkezli bu köklü topluluk, müzik tarihinin en saygın senfoni orkestralarından biri olma yolundaki ilk adımını attı.",
-      "kategori": "sanat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/New_York_Philharmonic"
-    },
-    {
-      "yil": 1963,
-      "baslik": "Televizyonda İlk Kez \"Anında Tekrar\" Teknolojisi Kullanıldı",
-      "metin": "ABD'nin Philadelphia kentinde oynanan Army-Navy Amerikan futbolu maçında ilk kez anında tekrar (instant replay) teknolojisi ekranlara geldi. Canlı yayında gerçekleşen bir olayın hemen ardından yeniden gösterilmesini sağlayan bu yenilik, spor yayıncılığında yeni bir dönem başlattı.",
+      "yil": 1868,
+      "baslik": "Londra Sokaklarında İlk Işıklı Trafik Lambaları",
+      "metin": "Dünyanın ilk ışıklı trafik lambaları Londra'da kullanılmaya başlandı. Bu yenilik, şehir içi ulaşım düzenlemesinde yepyeni bir dönemin kapılarını araladı.",
       "kategori": "icat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Instant_replay"
-    },
-    {
-      "yil": 1972,
-      "baslik": "Apollo 17 Son İnsanlı Ay Görevi İçin Yola Çıktı",
-      "metin": "NASA'nın Apollo programı kapsamındaki son insanlı Ay görevi olan Apollo 17 uzay yolculuğuna başladı. Eugene Cernan ve Harrison Schmitt'in Ay yüzeyinde yürüdüğü bu tarihi uçuş, insanların Ay'a ayak bastığı ve alçak Dünya yörüngesinin ötesine geçtiği son görev oldu.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Apollo_17"
-    },
-    {
-      "yil": 1995,
-      "baslik": "Galileo Uzay Aracı Jüpiter'e Ulaştı",
-      "metin": "NASA'nın insansız uzay araştırma aracı Galileo, altı yılı aşkın bir yolculuğun ardından Jüpiter'e vardı. Adını ünlü İtalyan gökbilimci Galileo Galilei'den alan uzay aracı, dev gaz gezegenini ve uydularını incelemek üzere yörüngede kritik araştırmalara başladı.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Galileo_(spacecraft)"
-    },
-    {
-      "yil": 2002,
-      "baslik": "Azra Akın Dünya Güzeli Seçildi",
-      "metin": "Londra'da 51'incisi düzenlenen Dünya Güzellik Yarışması'nda Türkiye Güzeli Azra Akın birinci seçilerek Dünya Güzeli unvanını kazandı. İngiltere'nin başkentinde gerçekleşen organizasyon, Türkiye için unutulmaz bir başarıya sahne oldu.",
-      "kategori": "sanat",
       "kaynakUrl": "https://tr.wikipedia.org/wiki/Londra"
+    },
+    {
+      "yil": 2010,
+      "baslik": "Uzay Aracını Yörüngeye Gönderip Kurtaran İlk Özel Şirket",
+      "metin": "SpaceX, Falcon 9 roketinin ikinci fırlatılışı ve Dragon uzay aracının ilk uçuşuyla uzay tarihine geçti. Bu başarıyla şirket, uzay aracı fırlatıp yörüngeye oturtan ve başarılı şekilde geri kurtaran ilk özel kurum oldu.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1"
+    },
+    {
+      "yil": 2010,
+      "baslik": "Güneş Yelkeni Teknolojisini Test Eden IKAROS",
+      "metin": "Japon deneysel uzay aracı IKAROS, Venüs'e 80.800 kilometre mesafeden geçerek planlanan uçuşunu gerçekleştirdi. Bu görev, uzay seyahatlerinde güneş yelkeni teknolojisinin başarıyla test edilmesini sağladı.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/IKAROS"
+    },
+    {
+      "yil": 2013,
+      "baslik": "Antarktika'da Konser Veren İlk Müzik Grubu",
+      "metin": "Metallica, Antarktika kıtasında bir konser vererek tarihe geçti. Bu performansla grup, yedi kıtada birden konser veren ilk müzik grubu olma unvanını kazandı.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Metallica"
     }
   ]
 }
