@@ -1,42 +1,56 @@
 {
-  "tarih": "2026-12-08",
+  "tarih": "2026-12-09",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1660,
-      "baslik": "İngiltere Sahhnelerinde Profesyonel Kadın Oyuncu",
-      "metin": "Margaret Hughes, İngiliz tiyatro sahnesinde profesyonel olarak yer alan ilk kadın oyuncu olarak kayıtlara geçti. Sanatçının bu performansı, tiyatro tarihinde kadınların sahnede yer alması adına bir dönüm noktası oldu.",
-      "kategori": "sanat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Margaret_Hughes"
-    },
-    {
       "yil": 1868,
-      "baslik": "Londra Sokaklarında İlk Işıklı Trafik Lambaları",
-      "metin": "Dünyanın ilk ışıklı trafik lambaları Londra'da kullanılmaya başlandı. Bu yenilik, şehir içi ulaşım düzenlemesinde yepyeni bir dönemin kapılarını araladı.",
+      "baslik": "Londra'da Dünyanın İlk Trafik Işıkları Hizmete Girdi",
+      "metin": "İngiltere'de Westminster Sarayı'nın dışına, araç trafiğini düzenlemek amacıyla tarihin ilk trafik ışıkları yerleştirildi. Demiryolu sinyallerini andıran bu mekanik sistem, gündüzleri semaphore kollarıyla yön veriyor, geceleri ise kırmızı ve yeşil gaz lambalarıyla aydınlatılıyordu.",
       "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Londra"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Traffic_light"
     },
     {
-      "yil": 2010,
-      "baslik": "Uzay Aracını Yörüngeye Gönderip Kurtaran İlk Özel Şirket",
-      "metin": "SpaceX, Falcon 9 roketinin ikinci fırlatılışı ve Dragon uzay aracının ilk uçuşuyla uzay tarihine geçti. Bu başarıyla şirket, uzay aracı fırlatıp yörüngeye oturtan ve başarılı şekilde geri kurtaran ilk özel kurum oldu.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/SpaceX_COTS_Demo_Flight_1"
+      "yil": 1892,
+      "baslik": "İngiltere'nin Köklü Futbol Kulübü Newcastle United Kuruldu",
+      "metin": "İngiliz futbolunun en köklü ve tutkulu ekiplerinden biri olan Newcastle United FC kuruldu. Kulüp, kuruluşundan itibaren İngiltere futbol kültürünün vazgeçilmez simgelerinden biri haline geldi.",
+      "kategori": "spor",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/%C4%B0ngiltere"
     },
     {
-      "yil": 2010,
-      "baslik": "Güneş Yelkeni Teknolojisini Test Eden IKAROS",
-      "metin": "Japon deneysel uzay aracı IKAROS, Venüs'e 80.800 kilometre mesafeden geçerek planlanan uçuşunu gerçekleştirdi. Bu görev, uzay seyahatlerinde güneş yelkeni teknolojisinin başarıyla test edilmesini sağladı.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/IKAROS"
+      "yil": 1906,
+      "baslik": "Programlama Dillerinin Öncüsü Grace Hopper Dünyaya Geldi",
+      "metin": "Amerikalı bilgisayar bilimcisi, matematikçi ve ABD Donanması tuğamiralı Grace Hopper doğdu. COBOL dilinin temelini hazırlayan Hopper, makineden bağımsız programlama dilleri teorisini ortaya koyarak modern yazılım dünyasının kapılarını araladı.",
+      "kategori": "dogum",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Grace_Hopper"
     },
     {
-      "yil": 2013,
-      "baslik": "Antarktika'da Konser Veren İlk Müzik Grubu",
-      "metin": "Metallica, Antarktika kıtasında bir konser vererek tarihe geçti. Bu performansla grup, yedi kıtada birden konser veren ilk müzik grubu olma unvanını kazandı.",
+      "yil": 1968,
+      "baslik": "Douglas Engelbart Bilgisayar Faresini İlk Kez Tanıttı",
+      "metin": "Amerikalı mühendis Douglas Engelbart, teknoloji tarihine 'Tüm Demoların Anası' olarak geçen efsanevi sunumunu gerçekleştirdi. NLS bilgisayar sistemi üzerinden yapılan bu tarihi gösterimde bilgisayar faresi, hipermetin ve grafiksel kullanıcı arayüzü halka açık şekilde ilk kez tanıtıldı.",
+      "kategori": "icat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Douglas_Engelbart"
+    },
+    {
+      "yil": 1979,
+      "baslik": "Çiçek Hastalığının Kökünün Tamamen Kazındığı Onaylandı",
+      "metin": "Dünya Sağlık Örgütü, çağlar boyu milyonlarca insanın ölümüne neden olan çiçek hastalığı virüsünün küresel olarak yok edildiğini tescilledi. Böylece çiçek hastalığı, insanlık tarihinde aşı ve tıp yoluyla tamamen ortadan kaldırılan ilk bulaşıcı hastalık oldu.",
+      "kategori": "bilim",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Smallpox"
+    },
+    {
+      "yil": 1995,
+      "baslik": "Nâzım Hikmet'in 'Rüzgâra Karşı Yürüyen Adam' Heykeli Dikildi",
+      "metin": "Çağdaş Türk şiirinin büyük ustası Nâzım Hikmet Ran anısına yapılan 'Rüzgâra Karşı Yürüyen Adam' heykeli, Ankara Atatürk Kültür Merkezi bahçesine yerleştirildi. Şiirleri elliyi aşkın dile çevrilen ve serbest nazmın öncüsü olan şairin anısı bu özel anıtla yaşatıldı.",
       "kategori": "sanat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Metallica"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/N%C3%A2z%C4%B1m_Hikmet"
+    },
+    {
+      "yil": 2006,
+      "baslik": "Discovery Uzay Mekiği STS-116 Göreviyle Fırlatıldı",
+      "metin": "NASA'nın Uzay Mekiği programı kapsamında Discovery mekiği, STS-116 görevi için uzaya başarıyla fırlatıldı. Uçuşun temel amacı, Uluslararası Uzay İstasyonu'nun ana iskeletini güçlendirecek olan P5 kiriş segmentini yörüngeye taşımaktı.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_program"
     }
   ]
 }
