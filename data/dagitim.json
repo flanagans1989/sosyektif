@@ -2712,8 +2712,14 @@
       "bluesky": {
         "durum": "ok",
         "deneme": 1,
-        "sonDeneme": "2026-12-09T05:05:23.228Z",
-        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n47lo22bg52s"
+        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n47lo22bg52s",
+        "sonDeneme": "2026-12-09T05:05:23.228Z"
+      },
+      "instagram": {
+        "durum": "ok",
+        "deneme": 1,
+        "sonDeneme": "2026-12-09T05:07:21.686Z",
+        "id": "18478047505137953"
       }
     },
     "reelIdleri": {}
