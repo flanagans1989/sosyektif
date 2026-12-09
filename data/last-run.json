@@ -1,13 +1,11 @@
 {
-  "tarih": "2026-12-08T05:02:32.667Z",
+  "tarih": "2026-12-09T05:04:29.684Z",
   "basarili": true,
   "uretilenIcerikSayisi": 1,
-  "otomatikYayinlanan": 0,
-  "onayaDusen": 1,
-  "reddedilen": 3,
+  "otomatikYayinlanan": 1,
+  "onayaDusen": 0,
+  "reddedilen": 1,
   "hatalar": [
-    "Cumhuriyetçi Türk Partisi: uygun değil: Siyaset ve siyasi partiler içerik politikamız gereği uygun değildir.",
-    "Sıla Usar İncirli: uygun değil: Yaşayan bir siyasetçi olması nedeniyle site politikalarına aykırıdır.",
-    "2026 Kuzey Kıbrıs Türk Cumhuriyeti genel seçimleri: uygun değil: Siyaset ve seçimlerle ilgili konular sitenin yayın politikasına ve kurallarına uygun değildir."
+    "Bekir Bozdağ: uygun değil: Siyasetçiler ve yaşayan politikacılar konu odağı olarak uygun değildir."
   ]
 }

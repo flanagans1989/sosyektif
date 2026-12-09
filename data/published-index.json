@@ -1099,5 +1099,14 @@
     "format": "liste",
     "yayinTarihi": "2026-12-08T05:02:32.133Z",
     "otomatikYayinlandi": false
+  },
+  {
+    "slug": "bkm-mutfak-turk-sinemasini-ve-tiyatrosunu-sekillendiren-6-gercek",
+    "baslik": "BKM Mutfak: Türk Sinemasını ve Tiyatrosunu Şekillendiren 6 Gerçek",
+    "konuParmakIzi": "bkm mutfak",
+    "kategori": "eglence",
+    "format": "quiz",
+    "yayinTarihi": "2026-12-09T05:04:28.570Z",
+    "otomatikYayinlandi": true
   }
 ]
