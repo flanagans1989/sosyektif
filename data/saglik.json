@@ -1,5 +1,5 @@
 {
-  "sonDenetim": "2026-12-09T06:01:11.510Z",
+  "sonDenetim": "2026-12-09T06:18:06.537Z",
   "toplamKontrol": 49,
   "sorunlar": {
     "onay-bekleyen": {
@@ -14,12 +14,6 @@
       "durum": "uyari",
       "detay": "Unsplash: UNSPLASH_ACCESS_KEY tanımlı değil (yedek kaynak, zorunlu değil).",
       "ilkGorulme": "2026-09-13T18:46:39.852Z"
-    },
-    "telegram-admin": {
-      "alan": "Telegram",
-      "durum": "hata",
-      "detay": "Admin sohbeti: erişilemedi",
-      "ilkGorulme": "2026-12-09T06:01:11.510Z"
     },
     "kanal-telegram": {
       "alan": "Sosyal kanallar",
