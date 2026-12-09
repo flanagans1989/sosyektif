@@ -2705,5 +2705,17 @@
       }
     },
     "reelIdleri": {}
+  },
+  "bkm-mutfak-turk-sinemasini-ve-tiyatrosunu-sekillendiren-6-gercek": {
+    "eklendi": "2026-12-09T05:05:22.256Z",
+    "kanallar": {
+      "bluesky": {
+        "durum": "ok",
+        "deneme": 1,
+        "sonDeneme": "2026-12-09T05:05:23.228Z",
+        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n47lo22bg52s"
+      }
+    },
+    "reelIdleri": {}
   }
 }
