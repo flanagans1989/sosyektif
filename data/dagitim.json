@@ -2734,5 +2734,17 @@
       }
     },
     "reelIdleri": {}
+  },
+  "eski-bir-sinema-salonundan-sanat-mabedine-bkm-tarihini-ne-kadar-iyi-biliyorsun": {
+    "eklendi": "2026-12-10T05:05:27.723Z",
+    "kanallar": {
+      "bluesky": {
+        "durum": "ok",
+        "deneme": 1,
+        "sonDeneme": "2026-12-10T05:05:28.992Z",
+        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n4c454zdcd2m"
+      }
+    },
+    "reelIdleri": {}
   }
 }
