@@ -1,9 +1,20 @@
 {
-  "tarih": "2026-12-10T05:04:31.596Z",
-  "basarili": true,
-  "uretilenIcerikSayisi": 1,
-  "otomatikYayinlanan": 1,
+  "tarih": "2026-12-11T05:01:46.528Z",
+  "basarili": false,
+  "uretilenIcerikSayisi": 0,
+  "otomatikYayinlanan": 0,
   "onayaDusen": 0,
-  "reddedilen": 0,
-  "hatalar": []
+  "reddedilen": 10,
+  "hatalar": [
+    "Necati Akpınar: \"BKM Mutfak\" daha önce işlendi",
+    "Regaip Kandili: sınıflandırma hatası: Expected ':' after property name in JSON at position 140 (line 5 column 67)",
+    "2027 UEFA ülkeler sıralaması: \"UEFA ülkeler sıralaması\" daha önce işlendi",
+    "2016 Beşiktaş saldırıları: uygun değil: Suç, şiddet, adli olaylar, afet, kaza ve savaş/terör haberleri sitemizin yayın politikasına uygun değildir.",
+    "Muhterem İnce: uygun değil: Yaşayan gerçek kişilerin kendisi konu odağı olamaz.",
+    "2026 UEFA ülkeler sıralaması: \"UEFA ülkeler sıralaması\" daha önce işlendi",
+    "Gadi Ayzenkot: uygun değil: Yaşayan siyasetçi ve asker (yaşayan gerçek kişi)",
+    "Binyamin Netanyahu: uygun değil: Yaşayan siyasi bir figür.",
+    "Levent Alpöge: uygun değil: Konu odağı yaşayan bir gerçek kişidir.",
+    "2028 UEFA ülkeler sıralaması: \"UEFA ülkeler sıralaması\" daha önce işlendi"
+  ]
 }
