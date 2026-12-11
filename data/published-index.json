@@ -1117,5 +1117,14 @@
     "format": "quiz",
     "yayinTarihi": "2026-12-10T05:04:29.905Z",
     "otomatikYayinlandi": true
+  },
+  {
+    "slug": "konyanin-asirlik-gelenegi-sivlilik-hakkinda-5-bilgi",
+    "baslik": "Konya'nın Asırlık Geleneği Şivlilik Hakkında 5 Bilgi",
+    "konuParmakIzi": "şivlilik",
+    "kategori": "yasam",
+    "format": "trivia",
+    "yayinTarihi": "2026-12-11T05:20:48.447Z",
+    "otomatikYayinlandi": false
   }
 ]
