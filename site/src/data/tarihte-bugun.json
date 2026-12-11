@@ -1,56 +1,63 @@
 {
-  "tarih": "2026-12-10",
+  "tarih": "2026-12-11",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1684,
-      "baslik": "Edmond Halley, Isaac Newton'ın Kütleçekim Çalışmasını Sundu",
-      "metin": "İngiliz gökbilimci Edmond Halley, Isaac Newton'ın kütleçekim teorisini ve Kepler yasalarının türetilişini içeren tarihi makaleyi Royal Society'ye sundu. 'De motu corporum in gyrum' başlıklı bu metin, modern fizik anlayışını kökten değiştirecek bilimsel devrimin en önemli adımlarından biri oldu.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Isaac_Newton"
+      "yil": 1675,
+      "baslik": "Antonio de Vea Seferi Patagonya'daki San Rafael Gölü'ne Ulaştı",
+      "metin": "İspanyol denizci Antonio de Vea'nın liderliğindeki keşif heyeti, Batı Patagonya'nın çetin fiyortlarını aşarak San Rafael Gölü'ne giriş yaptı. Bölgedeki kanalları ve coğrafi rotaları incelemek üzere gerçekleştirilen bu deniz seferi, Güney Amerika'nın güney kıyılarının haritalanmasında önemli bir adım oldu.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Antonio_de_Vea_expedition"
     },
     {
-      "yil": 1768,
-      "baslik": "Encyclopædia Britannica'nın İlk Baskısı Yayımlandı",
-      "metin": "Dünyanın en köklü başvuru kaynaklarından biri olan Encyclopædia Britannica'nın ilk edisyonu İskoçya'nın Edinburgh kentinde yayımlandı. Colin Macfarquhar ve Andrew Bell tarafından kurulan bu devasa eser, üç cilt halinde genel bilgi referansı olarak okurlarla buluştu.",
-      "kategori": "tarih",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/First_edition_of_the_Encyclop%C3%A6dia_Britannica"
+      "yil": 1843,
+      "baslik": "Tüberküloz Basilisi Keşfeden Robert Koch Doğdu",
+      "metin": "Modern bakteriyolojinin temellerini atan Alman hekim ve mikrobiyolog Heinrich Hermann Robert Koch dünyaya geldi. Tüberküloz üzerine yaptığı çığır açıcı inceleme ve keşifler sayesinde Koch, 1905 yılında Nobel Fizyoloji veya Tıp Ödülü'ne layık görüldü.",
+      "kategori": "dogum",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Robert_Koch"
     },
     {
-      "yil": 1799,
-      "baslik": "Fransa Metreyi Resmi Uzunluk Birimi Olarak Kabul Etti",
-      "metin": "Fransa, karmaşık yerel ölçüm standartlarına son vererek metreyi ülkenin resmi uzunluk birimi ilan etti. Bu tarihi adım, günümüzde dünyanın neredeyse tamamında standart olarak benimsenen metrik sistemin küresel yolculuğunu başlattı.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Unit_of_length"
-    },
-    {
-      "yil": 1863,
-      "baslik": "Londra Metrosu Hizmete Açıldı",
-      "metin": "İngiltere'nin başkentinde inşa edilen Londra metrosu resmi olarak seferlerine başladı. Londra ile çevre yerleşimleri yer altından raylı hatla birbirine bağlayan bu sistem, modern kent içi toplu taşımanın öncüsü oldu.",
-      "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Londra_Metrosu"
+      "yil": 1882,
+      "baslik": "Kuantum Mekaniğinin Öncüsü Max Born Doğdu",
+      "metin": "Kuantum mekaniğinin matematiksel temellerini kurarak çağdaş fiziğin seyrini değiştiren Alman-İngiliz teorik fizikçi Max Born dünyaya geldi. Katı hâl fiziği ve optik alanlarına da unutulmaz katkılar sunan dahi bilim insanı, atom altı dünyanın anlaşılmasını sağlayan çalışmalarıyla Nobel Fizik Ödülü'nü kazandı.",
+      "kategori": "dogum",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Max_Born"
     },
     {
       "yil": 1901,
-      "baslik": "Tarihteki İlk Nobel Ödülleri Sahiplerine Verildi",
-      "metin": "Alfred Nobel'in ölümünün beşinci yıl dönümünde Stockholm'de düzenlenen ilk törenle Nobel Ödülleri sahiplerini buldu. Dinamitin mucidi Alfred Nobel'in vasiyetiyle insanlığa en büyük faydayı sağlayanları ödüllendirmek amacıyla kurulan gelenek resmen başlamış oldu.",
-      "kategori": "tarih",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Nobel_Prize"
+      "baslik": "Guglielmo Marconi İlk Transatlantik Radyo Sinyalini Gönderdi",
+      "metin": "İtalyan mucit Guglielmo Marconi, İngiltere'nin Cornwall bölgesindeki Poldhu istasyonundan Newfoundland'deki St. John's'a ilk kablosuz radyo sinyalini iletmeyi başardı. Kıtalararası mesafeyi aşan bu tarihi deneme, modern kablosuz iletişim teknolojilerinin doğuşunu simgeledi.",
+      "kategori": "icat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
     },
     {
-      "yil": 1988,
-      "baslik": "Türkiye'deki İlk Karaciğer Nakli Ameliyatı Gerçekleştirildi",
-      "metin": "Türkiye tıp tarihinde çığır açan ilk karaciğer nakli operasyonu Ankara Hacettepe Üniversitesi'nde yapıldı. Hayati ameliyatı Prof. Dr. Mehmet Haberal ve cerrahi ekibi başarıyla tamamladı.",
-      "kategori": "bilim",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Hacettepe_%C3%9Cniversitesi"
+      "yil": 1901,
+      "baslik": "Birleşik Krallık'ta İlk Masa Tenisi Turnuvası Düzenlendi",
+      "metin": "Tarihin ilk resmi masa tenisi turnuvası Birleşik Krallık'ta gerçekleştirildi. İki veya dört oyuncunun ağla bölünmüş bir masa üzerinde karşılıklı küçük bir topu raketle yönlendirdiği bu eğlenceli oyun, düzenlenen turnuvayla birlikte organize bir spor dalı kimliği kazandı.",
+      "kategori": "spor",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Masa_tenisi"
     },
     {
-      "yil": 1993,
-      "baslik": "Efsanevi Video Oyunu Doom Piyasaya Sürüldü",
-      "metin": "id Software tarafından MS-DOS için geliştirilen kült video oyunu Doom ilk kez oyuncularla buluştu. Bir uzay askerinin mücadelesini konu alan yapım, birinci şahıs nişancı türünün atası kabul edilerek oyun dünyasında devrim yarattı.",
+      "yil": 1972,
+      "baslik": "Apollo 17 ile İnsanlık Son Kez Ay'a Ayak Bastı",
+      "metin": "NASA'nın Apollo programı kapsamındaki son mürettebatlı uçuş olan Apollo 17, Ay yüzeyine başarıyla iniş yaptı. Astronotlar Gene Cernan ve Harrison Schmitt'in Ay yüzeyinde yürüdüğü bu tarihi görev, insanların Dünya'nın uydusuna ayak bastığı en son sefer olarak kayıtlara geçti.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Apollo_17"
+    },
+    {
+      "yil": 1981,
+      "baslik": "Muhammed Ali Son Profesyonel Boks Maçına Çıktı",
+      "metin": "Tüm zamanların en büyük ağır sıklet boksörü kabul edilen ve 'En Büyüğü' lakabıyla tanınan Muhammed Ali, kariyerinin son profesyonel maçına çıktı. Küresel bir kültürel ikona dönüşen efsanevi sporcu, bu karşılaşmayla birlikte ringlerdeki unutulmaz serüvenini noktaladı.",
+      "kategori": "spor",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+    },
+    {
+      "yil": 2004,
+      "baslik": "Türkiye'nin İlk Modern Sanat Müzesi İstanbul Modern Açıldı",
+      "metin": "İstanbul'un Karaköy semtinde kurulan İstanbul Modern Sanat Müzesi kapılarını sanatseverlere açtı. Türkiye'nin ilk modern ve çağdaş sanat müzesi olma özelliğini taşıyan kurum, kentin kültürel yaşamında yeni bir dönemin başlangıcı oldu.",
       "kategori": "sanat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_Modern"
     }
   ]
 }
