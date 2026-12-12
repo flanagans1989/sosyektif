@@ -1,63 +1,42 @@
 {
-  "tarih": "2026-12-11",
+  "tarih": "2026-12-12",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1675,
-      "baslik": "Antonio de Vea Seferi Patagonya'daki San Rafael Gölü'ne Ulaştı",
-      "metin": "İspanyol denizci Antonio de Vea'nın liderliğindeki keşif heyeti, Batı Patagonya'nın çetin fiyortlarını aşarak San Rafael Gölü'ne giriş yaptı. Bölgedeki kanalları ve coğrafi rotaları incelemek üzere gerçekleştirilen bu deniz seferi, Güney Amerika'nın güney kıyılarının haritalanmasında önemli bir adım oldu.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Antonio_de_Vea_expedition"
-    },
-    {
-      "yil": 1843,
-      "baslik": "Tüberküloz Basilisi Keşfeden Robert Koch Doğdu",
-      "metin": "Modern bakteriyolojinin temellerini atan Alman hekim ve mikrobiyolog Heinrich Hermann Robert Koch dünyaya geldi. Tüberküloz üzerine yaptığı çığır açıcı inceleme ve keşifler sayesinde Koch, 1905 yılında Nobel Fizyoloji veya Tıp Ödülü'ne layık görüldü.",
-      "kategori": "dogum",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Robert_Koch"
-    },
-    {
-      "yil": 1882,
-      "baslik": "Kuantum Mekaniğinin Öncüsü Max Born Doğdu",
-      "metin": "Kuantum mekaniğinin matematiksel temellerini kurarak çağdaş fiziğin seyrini değiştiren Alman-İngiliz teorik fizikçi Max Born dünyaya geldi. Katı hâl fiziği ve optik alanlarına da unutulmaz katkılar sunan dahi bilim insanı, atom altı dünyanın anlaşılmasını sağlayan çalışmalarıyla Nobel Fizik Ödülü'nü kazandı.",
-      "kategori": "dogum",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Max_Born"
+      "yil": 1900,
+      "baslik": "Johann Waaler Kağıt Ataşının Patentini Aldı",
+      "metin": "Norveçli Johann Waaler, günümüzde ofislerin vazgeçilmezi olan kağıt tutacağının yani ataşın patentini aldı. Belgeleri birbirine zarar vermeden tutturmayı sağlayan bu pratik buluş, dünyanın en yaygın kullanılan kırtasiye ürünlerinden biri haline geldi.",
+      "kategori": "icat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Norve%C3%A7"
     },
     {
       "yil": 1901,
-      "baslik": "Guglielmo Marconi İlk Transatlantik Radyo Sinyalini Gönderdi",
-      "metin": "İtalyan mucit Guglielmo Marconi, İngiltere'nin Cornwall bölgesindeki Poldhu istasyonundan Newfoundland'deki St. John's'a ilk kablosuz radyo sinyalini iletmeyi başardı. Kıtalararası mesafeyi aşan bu tarihi deneme, modern kablosuz iletişim teknolojilerinin doğuşunu simgeledi.",
+      "baslik": "Guglielmo Marconi İlk Transatlantik Radyo Sinyalini Aldı",
+      "metin": "İtalyan mucit Guglielmo Marconi, Newfoundland'deki Signal Hill mevkiinde ilk transatlantik radyo sinyalini almayı başardı. Mors alfabesindeki 'S' harfinden oluşan bu sinyal, kıtalararası kablosuz iletişimin başladığı tarihi an olarak kayıtlara geçti.",
       "kategori": "icat",
       "kaynakUrl": "https://en.wikipedia.org/wiki/Guglielmo_Marconi"
     },
     {
-      "yil": 1901,
-      "baslik": "Birleşik Krallık'ta İlk Masa Tenisi Turnuvası Düzenlendi",
-      "metin": "Tarihin ilk resmi masa tenisi turnuvası Birleşik Krallık'ta gerçekleştirildi. İki veya dört oyuncunun ağla bölünmüş bir masa üzerinde karşılıklı küçük bir topu raketle yönlendirdiği bu eğlenceli oyun, düzenlenen turnuvayla birlikte organize bir spor dalı kimliği kazandı.",
-      "kategori": "spor",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Masa_tenisi"
-    },
-    {
-      "yil": 1972,
-      "baslik": "Apollo 17 ile İnsanlık Son Kez Ay'a Ayak Bastı",
-      "metin": "NASA'nın Apollo programı kapsamındaki son mürettebatlı uçuş olan Apollo 17, Ay yüzeyine başarıyla iniş yaptı. Astronotlar Gene Cernan ve Harrison Schmitt'in Ay yüzeyinde yürüdüğü bu tarihi görev, insanların Dünya'nın uydusuna ayak bastığı en son sefer olarak kayıtlara geçti.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Apollo_17"
-    },
-    {
-      "yil": 1981,
-      "baslik": "Muhammed Ali Son Profesyonel Boks Maçına Çıktı",
-      "metin": "Tüm zamanların en büyük ağır sıklet boksörü kabul edilen ve 'En Büyüğü' lakabıyla tanınan Muhammed Ali, kariyerinin son profesyonel maçına çıktı. Küresel bir kültürel ikona dönüşen efsanevi sporcu, bu karşılaşmayla birlikte ringlerdeki unutulmaz serüvenini noktaladı.",
-      "kategori": "spor",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+      "yil": 1913,
+      "baslik": "Louvre'dan Çalınan Mona Lisa Tablosu Floransa'da Bulundu",
+      "metin": "1911 yılında Paris'teki Louvre Müzesi'nden çalınarak kaybolan dünyaca ünlü Mona Lisa tablosu, iki yıl sonra Floransa'da bulundu. Leonardo da Vinci'nin bu eşsiz şaheserinin bulunması, uluslararası sanat dünyasında büyük sevinç yarattı.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Louvre_M%C3%BCzesi"
     },
     {
       "yil": 2004,
-      "baslik": "Türkiye'nin İlk Modern Sanat Müzesi İstanbul Modern Açıldı",
-      "metin": "İstanbul'un Karaköy semtinde kurulan İstanbul Modern Sanat Müzesi kapılarını sanatseverlere açtı. Türkiye'nin ilk modern ve çağdaş sanat müzesi olma özelliğini taşıyan kurum, kentin kültürel yaşamında yeni bir dönemin başlangıcı oldu.",
+      "baslik": "Fatih Akın'ın Duvara Karşı Filmi Avrupa'nın En İyisi Seçildi",
+      "metin": "Türk-Alman yönetmen Fatih Akın'ın yönettiği Duvara Karşı, Avrupa Film Akademisi tarafından 2004 Avrupa En İyi Film Ödülü'ne layık görüldü. Film, uluslararası festivallerde kazandığı başarılarla Türk sineması için de gurur kaynağı oldu.",
       "kategori": "sanat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/%C4%B0stanbul_Modern"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Fatih_Ak%C4%B1n"
+    },
+    {
+      "yil": 2012,
+      "baslik": "Kuzey Kore Kwangmyŏngsŏng-3 Uydusunu Yörüngeye Gönderdi",
+      "metin": "Kuzey Kore, Kwangmyŏngsŏng-3 Unit 2 adlı aracı yörüngeye ulaştırarak ilk başarılı uydu fırlatmasını gerçekleştirdi. Yer gözlem amacıyla uzaya gönderilen bu araç, ülkenin yörüngeye yerleşen ilk uydusu oldu.",
+      "kategori": "uzay",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Kwangmy%C5%8Fngs%C5%8Fng-3_Unit_2"
     }
   ]
 }
