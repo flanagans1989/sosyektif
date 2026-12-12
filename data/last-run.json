@@ -1,12 +1,12 @@
 {
-  "tarih": "2026-12-11T05:20:48.982Z",
+  "tarih": "2026-12-12T05:03:27.436Z",
   "basarili": true,
   "uretilenIcerikSayisi": 1,
   "otomatikYayinlanan": 0,
   "onayaDusen": 1,
   "reddedilen": 2,
   "hatalar": [
-    "Regaip Kandili: sınıflandırma hatası: Expected ':' after property name in JSON at position 159 (line 5 column 86)",
-    "Ahmet Türk: uygun değil: Yaşayan siyasetçiler ve güncel politik figürler sitenin yayın politikasına ve kurallarına uygun değildir."
+    "Deniz Yavuzyılmaz: uygun değil: Konu odağı yaşayan bir gerçek kişidir ve sitemizin kuralları gereği yaşayan gerçek kişiler içerik odağı olamaz.",
+    "Recep İvedik 8: \"Recep İvedik\" için yeterli Vikipedi kaynağı yok"
   ]
 }
