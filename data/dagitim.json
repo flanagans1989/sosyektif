@@ -2763,5 +2763,17 @@
       }
     },
     "reelIdleri": {}
+  },
+  "turkiyenin-illeri-hakkinda-duyunca-sasirtacak-5-detayli-bilgi-ve-test": {
+    "eklendi": "2026-12-13T05:02:30.135Z",
+    "kanallar": {
+      "bluesky": {
+        "durum": "ok",
+        "deneme": 1,
+        "sonDeneme": "2026-12-13T05:02:31.107Z",
+        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n4jnelq7zs2u"
+      }
+    },
+    "reelIdleri": {}
   }
 }
