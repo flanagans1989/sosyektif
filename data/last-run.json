@@ -1,12 +1,12 @@
 {
-  "tarih": "2026-12-12T05:03:27.436Z",
+  "tarih": "2026-12-13T05:01:46.790Z",
   "basarili": true,
   "uretilenIcerikSayisi": 1,
-  "otomatikYayinlanan": 0,
-  "onayaDusen": 1,
+  "otomatikYayinlanan": 1,
+  "onayaDusen": 0,
   "reddedilen": 2,
   "hatalar": [
-    "Deniz Yavuzyılmaz: uygun değil: Konu odağı yaşayan bir gerçek kişidir ve sitemizin kuralları gereği yaşayan gerçek kişiler içerik odağı olamaz.",
-    "Recep İvedik 8: \"Recep İvedik\" için yeterli Vikipedi kaynağı yok"
+    "Derya Bedavacı: uygun değil: Yaşayan bir gerçek kişi (sanatçı/müzisyen) odaklı içerik.",
+    "Eylül Lize Kandemir: uygun değil: Yaşayan gerçek kişi odaklı içerik"
   ]
 }

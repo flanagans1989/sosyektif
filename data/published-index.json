@@ -1135,5 +1135,14 @@
     "format": "trivia",
     "yayinTarihi": "2026-12-12T05:03:27.084Z",
     "otomatikYayinlandi": false
+  },
+  {
+    "slug": "turkiyenin-illeri-hakkinda-duyunca-sasirtacak-5-detayli-bilgi-ve-test",
+    "baslik": "Türkiye'nin İlleri Hakkında Duyunca Şaşırtacak 5 Detaylı Bilgi ve Test",
+    "konuParmakIzi": "türkiye'nin illeri",
+    "kategori": "yasam",
+    "format": "quiz",
+    "yayinTarihi": "2026-12-13T05:01:45.664Z",
+    "otomatikYayinlandi": true
   }
 ]
