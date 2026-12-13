@@ -2770,8 +2770,14 @@
       "bluesky": {
         "durum": "ok",
         "deneme": 1,
-        "sonDeneme": "2026-12-13T05:02:31.107Z",
-        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n4jnelq7zs2u"
+        "id": "at://did:plc:3kd4ehwycnuxmrpb67pxliiy/app.bsky.feed.post/3n4jnelq7zs2u",
+        "sonDeneme": "2026-12-13T05:02:31.107Z"
+      },
+      "instagram": {
+        "durum": "ok",
+        "deneme": 1,
+        "sonDeneme": "2026-12-13T05:04:21.801Z",
+        "id": "17961082968291107"
       }
     },
     "reelIdleri": {}
