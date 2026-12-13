@@ -1,5 +1,5 @@
 {
-  "sonDenetim": "2026-12-13T00:01:35.749Z",
+  "sonDenetim": "2026-12-13T00:17:35.397Z",
   "toplamKontrol": 48,
   "sorunlar": {
     "onay-bekleyen": {
@@ -14,12 +14,6 @@
       "durum": "uyari",
       "detay": "Unsplash: UNSPLASH_ACCESS_KEY tanımlı değil (yedek kaynak, zorunlu değil).",
       "ilkGorulme": "2026-09-13T18:46:39.852Z"
-    },
-    "llm-gemini": {
-      "alan": "Yapay zekâ",
-      "durum": "hata",
-      "detay": "Gemini: fetch failed",
-      "ilkGorulme": "2026-12-13T00:01:35.749Z"
     },
     "kanal-telegram": {
       "alan": "Sosyal kanallar",
