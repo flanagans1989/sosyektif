@@ -1144,5 +1144,14 @@
     "format": "quiz",
     "yayinTarihi": "2026-12-13T05:01:45.664Z",
     "otomatikYayinlandi": true
+  },
+  {
+    "slug": "erdal-eren-hakkinda-bilinen-5-tarihi-gercek",
+    "baslik": "Erdal Eren Hakkında Bilinen 5 Tarihî Gerçek",
+    "konuParmakIzi": "erdal eren",
+    "kategori": "tarih",
+    "format": "trivia",
+    "yayinTarihi": "2026-12-14T05:02:23.405Z",
+    "otomatikYayinlandi": false
   }
 ]
