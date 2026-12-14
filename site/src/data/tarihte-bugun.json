@@ -1,62 +1,63 @@
 {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-14",
   "uretenProvider": "gemini",
   "hakemProvider": "groq",
   "olaylar": [
     {
-      "yil": 1642,
-      "baslik": "Abel Tasman Yeni Zelanda'ya Ulaşan İlk Avrupalı Oldu",
-      "metin": "Hollandalı denizci ve kâşif Abel Tasman, Güney Pasifik'teki tarihi seferi sırasında Yeni Zelanda'yı keşfetti. Tasman, bölgeyi ilk kez kayıtlara geçiren Avrupalı olarak dünya coğrafya haritasına adını yazdırdı.",
-      "kategori": "kesif",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Hollanda"
-    },
-    {
-      "yil": 1816,
-      "baslik": "Mühendis ve Mucit Werner von Siemens Dünyaya Geldi",
-      "metin": "Elektrik mühendisi, sanayici ve küresel teknoloji devi Siemens'in kurucusu olan Werner von Siemens doğdu. İsmi uluslararası elektrik iletkenlik birimine (siemens) verilen ünlü mucit, modern telekomünikasyonun ve elektrotekniğin öncülerinden biri oldu.",
-      "kategori": "dogum",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Werner_von_Siemens"
-    },
-    {
-      "yil": 1903,
-      "baslik": "Dondurma Keyfini Değiştiren Buluş: Dondurma Külahı Patenti",
-      "metin": "İtalyan asıllı Amerikalı dondurma satıcısı Italo Marcioni, tasarladığı dondurma külahının patentini aldı. Bu yenilik, dondurmanın tabak veya kaba ihtiyaç duymadan sokakta pratikçe tüketilmesini sağlayarak dondurma kültürünü kökten değiştirdi.",
-      "kategori": "icat"
-    },
-    {
-      "yil": 1928,
-      "baslik": "George Gershwin'in 'Paris'te Bir Amerikalı' Eseri Sahnelendi",
-      "metin": "Besteci George Gershwin'in caz esintili ünlü orkestra eseri Paris'te Bir Amerikalı, New York'taki Carnegie Hall'da prömiyerini yaptı. Gershwin'in Paris'te geçirdiği dönemden esinlenerek bestelediği bu senfonik şiir, müzik dünyasında büyük ilgi gördü.",
-      "kategori": "sanat",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/An_American_in_Paris"
-    },
-    {
-      "yil": 1937,
-      "baslik": "Gündelik Hayatı Kolaylaştıran İlk Seloteyp Satışa Çıktı",
-      "metin": "Basınca duyarlı yapışkan yüzeyiyle paketleme ve tamirat alışkanlıklarını değiştiren seloteyp ilk kez satışa sunuldu. Selüloz maddesi kullanılarak üretilen bu pratik ürün, kısa sürede tüm dünyanın vazgeçilmez bir parçası haline geldi.",
+      "yil": 1782,
+      "baslik": "Montgolfier Kardeşler'in İlk Sıcak Hava Balonu Denemesi",
+      "metin": "Joseph-Michel ve Jacques-Étienne Montgolfier kardeşler, Fransa'da insansız bir sıcak hava balonunu ilk kez başarıyla test etti. Gökyüzüne yükselen bu öncü balon yaklaşık 2,5 kilometre süzülerek insanlığın havacılık serüveninde yepyeni bir sayfa açtı.",
       "kategori": "icat",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/Bant"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Montgolfier_brothers"
     },
     {
-      "yil": 1962,
-      "baslik": "İlk Aktif Aktarıcı İletişim Uydusu Relay 1 Fırlatıldı",
-      "metin": "NASA, yörüngeye ilk aktif aktarıcı iletişim uydusu olan Relay 1'i fırlattı. Bu gelişme, uzay üzerinden telekomünikasyon sinyallerinin aktarılması teknolojisinde çığır açan bir adım oldu.",
-      "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/NASA"
+      "yil": 1900,
+      "baslik": "Max Planck ve Kuantum Teorisinin Doğuşu",
+      "metin": "Alman fizikçi Max Planck, Berlin Fizik Birliği'nde kara cisim ışıması yasasını ve kuantum teorisini sundu. Atom altı ölçekte enerjinin kesikli paketler halinde yayıldığını öne süren bu çalışma, modern fiziğin temellerini atarak bilim dünyasında devrim yarattı.",
+      "kategori": "bilim",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Max_Planck"
+    },
+    {
+      "yil": 1911,
+      "baslik": "Roald Amundsen Güney Kutbu'na Ulaşan İlk İnsan Oldu",
+      "metin": "Norveçli kâşif Roald Amundsen ve ekibi, Antarktika'nın dondurucu buzullarını aşarak Güney Kutbu'na ayak basan ilk insanlar oldu. Bu tarihi başarı, kutup keşiflerinin altın çağı olarak bilinen dönemin en büyük zaferlerinden biri olarak kayıtlara geçti.",
+      "kategori": "kesif",
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Norve%C3%A7"
+    },
+    {
+      "yil": 1925,
+      "baslik": "Alban Berg'in İlk Atonal Operası Wozzeck Sahnelendi",
+      "metin": "Avusturyalı besteci Alban Berg'in bestelediği ve ilk atonal opera olarak kabul edilen Wozzeck, Berlin Devlet Operası'nda prömiyerini gerçekleştirdi. Georg Büchner'in tiyatro oyununa dayanan eser, klasik opera kalıplarını yıkarak modern müzik tarihine damgasını vurdu.",
+      "kategori": "sanat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Wozzeck"
+    },
+    {
+      "yil": 1948,
+      "baslik": "Goldsmith ve Mann'in İlk Etkileşimli Elektronik Oyunu",
+      "metin": "Amerikalı fizikçiler Thomas T. Goldsmith Jr. ve Estle Ray Mann, katot ışın tüplü eğlence cihazı için patent hakkı kazandı. Oyuncuların bir ışık noktasını ekranda yönlendirmesine imkân tanıyan bu sıra dışı icat, günümüz video oyun sektörünün ilk adımı sayılıyor.",
+      "kategori": "icat",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Thomas_T._Goldsmith_Jr."
     },
     {
       "yil": 1972,
-      "baslik": "Ay Yüzeyine İnsanlı Son Adım: Apollo 17",
-      "metin": "NASA'nın Apollo 17 görevinde yer alan astronotlar Eugene Cernan ve Harrison Schmitt, görevlerinin üçüncü ve son Ay yürüyüşüne başladı. Bu tarihi görev, Cernan ve Schmitt'i günümüze kadar Ay yüzeyine ayak basan son insanlar yaptı.",
+      "baslik": "Gene Cernan Ay Yüzeyinde Yürüyen Son İnsan Oldu",
+      "metin": "Apollo 17 görevinin son araç dışı etkinliğini tamamlayan Amerikalı astronot Gene Cernan, Ay yüzeyinde yürüyen son insan unvanını aldı. Cernan'ın uzay aracına binmeden önce bıraktığı son ayak izleri, insanlığın Ay yüzeyindeki şimdilik son doğrudan temasını simgeliyor.",
       "kategori": "uzay",
-      "kaynakUrl": "https://en.wikipedia.org/wiki/Apollo_program"
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Extravehicular_activity"
     },
     {
-      "yil": 1998,
-      "baslik": "Türk Genç Kadın Kros Takımı Avrupa Şampiyonu Oldu",
-      "metin": "İtalya'da düzenlenen 5. Avrupa Kros Şampiyonası'nda piste çıkan Türk Genç Kadın millî takımı şampiyonluğa ulaştı. Genç sporcuların sergilediği üstün performans, Türk atletizmi adına önemli bir zafer olarak kayıtlara geçti.",
+      "yil": 1990,
+      "baslik": "Roman Kosecki Türkiye'nin Transfer Rekorunu Kırdı",
+      "metin": "Polonyalı forvet Roman Kosecki, 2 milyon dolar karşılığında Galatasaray kadrosuna dahil oldu. Bu astronomik bonservis bedeli, o güne dek bir futbolcu için Türkiye'de ödenmiş en yüksek transfer ücreti olarak spor tarihine geçti.",
       "kategori": "spor",
-      "kaynakUrl": "https://tr.wikipedia.org/wiki/%C4%B0talya"
+      "kaynakUrl": "https://tr.wikipedia.org/wiki/Roman_Kosecki"
+    },
+    {
+      "yil": 2004,
+      "baslik": "Dünyanın En Yüksek Köprüsü Millau Viyadüğü Açıldı",
+      "metin": "Fransa'nın Millau kenti yakınlarında Tarn Nehri vadisi üzerinde yükselen Millau Viyadüğü resmî törenle açıldı. Dünyanın en yüksek köprüsü unvanına sahip olan bu devasa kablo gergili yapı, modern mühendisliğin ve mimarinin sınırlarını zorlayan bir başyapıt kabul ediliyor.",
+      "kategori": "tarih",
+      "kaynakUrl": "https://en.wikipedia.org/wiki/Millau_Viaduct"
     }
   ]
 }
